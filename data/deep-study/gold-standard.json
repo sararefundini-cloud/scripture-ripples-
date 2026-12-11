@@ -1,0 +1,91 @@
+{
+  "pattern_id": "lot_moab_ruth",
+  "status": "Proposed - awaiting Sara",
+  "edges": [
+    {
+      "id": "edge-lot-moab",
+      "record_type": "edge",
+      "from": "lot",
+      "to": "moab",
+      "relationship": "genealogical",
+      "pattern_id": "lot_moab_ruth",
+      "evidence_class": "TEXT",
+      "source_passages": [
+        "Genesis 19:36",
+        "Genesis 19:37"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Genesis 19:36",
+          "token": "Lot"
+        },
+        {
+          "ref": "Genesis 19:37",
+          "token": "Moab"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "lot",
+        "moab",
+        "ruth"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Proposed chain. Genesis 19:36 says the daughters of Lot were with child by their father. Genesis 19:37 names the son Moab. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-moab-ruth",
+      "record_type": "edge",
+      "from": "moab",
+      "to": "ruth",
+      "relationship": "genealogical",
+      "pattern_id": "lot_moab_ruth",
+      "evidence_class": "TEXT",
+      "source_passages": [
+        "Genesis 19:37",
+        "Ruth 1:4",
+        "Ruth 1:22"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Genesis 19:37",
+          "token": "Moabites"
+        },
+        {
+          "ref": "Ruth 1:4",
+          "token": "Ruth"
+        },
+        {
+          "ref": "Ruth 1:4",
+          "token": "Moab"
+        },
+        {
+          "ref": "Ruth 1:22",
+          "token": "Moabitess"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "lot",
+        "moab",
+        "ruth"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Proposed chain. Genesis 19:37 calls Moab the father of the Moabites. Ruth 1:4 says Ruth was of the women of Moab. Ruth 1:22 calls her the Moabitess. The verses do not say Moab begat Ruth. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "patterns": [
+    {
+      "id": "lot_moab_ruth",
+      "title": "Lot, Moab, Ruth",
+      "status": "Proposed - awaiting Sara",
+      "summary": "Two connections: Lot to Moab, then Moab to Ruth. The verses name Moab as the son of Lot’s daughter and the father of the Moabites, and they call Ruth a woman of Moab. They do not say Moab begat Ruth."
+    },
+    {
+      "id": "uriah_literary_loop",
+      "title": "Uriah literary loop",
+      "status": "Proposed - awaiting Sara",
+      "summary": "The Bible in a Year page already calls the return from Uriah’s name on the roster to the letter in 2 Samuel 11 a literary loop. These two connections copy that path."
+    },
+    {
+      "id": "stoning_judicial_sentence",
+      "title": "Judicial stoning",
+      "status": "Proposed - awaiting Sara",
+      "summary": "The Stonings companion’s picture of a stoning carried out as a sentence under the Law. A deviation is a passage that companion already calls a counter-case or a misuse."
+    },
+    {
+      "id": "rock",
+      "title": "Rock connections",
+      "status": "Proposed - awaiting Sara",
+      "summary": "Verses the project already files as rock connections. The class Typology is the project’s existing label."
+    },
+    {
+      "id": "bread_of_life",
+      "title": "I am the bread of life",
+      "status": "Proposed - awaiting Sara",
+      "summary": "Old Testament verses this project already lists as echoes of this saying, each joined to the saying’s own verses. The class Typology is the project’s existing label."
+    },
+    {
+      "id": "light_of_the_world",
+      "title": "I am the light of the world",
+      "status": "Proposed - awaiting Sara",
+      "summary": "Old Testament verses this project already lists as echoes of this saying, each joined to the saying’s own verses. The class Typology is the project’s existing label."
+    },
+    {
+      "id": "the_door",
+      "title": "I am the door",
+      "status": "Proposed - awaiting Sara",
+      "summary": "Old Testament verses this project already lists as echoes of this saying, each joined to the saying’s own verses. The class Typology is the project’s existing label."
+    },
+    {
+      "id": "the_good_shepherd",
+      "title": "I am the good shepherd",
+      "status": "Proposed - awaiting Sara",
+      "summary": "Old Testament verses this project already lists as echoes of this saying, each joined to the saying’s own verses. The class Typology is the project’s existing label."
+    },
+    {
+      "id": "resurrection_and_life",
+      "title": "I am the resurrection, and the life",
+      "status": "Proposed - awaiting Sara",
+      "summary": "Old Testament verses this project already lists as echoes of this saying, each joined to the saying’s own verses. The class Typology is the project’s existing label."
+    },
+    {
+      "id": "way_truth_life",
+      "title": "I am the way, the truth, and the life",
+      "status": "Proposed - awaiting Sara",
+      "summary": "Old Testament verses this project already lists as echoes of this saying, each joined to the saying’s own verses. The class Typology is the project’s existing label."
+    },
+    {
+      "id": "the_true_vine",
+      "title": "I am the true vine",
+      "status": "Proposed - awaiting Sara",
+      "summary": "Old Testament verses this project already lists as echoes of this saying, each joined to the saying’s own verses. The class Typology is the project’s existing label."
+    },
+    {
+      "id": "before_abraham",
+      "title": "Before Abraham was, I am",
+      "status": "Proposed - awaiting Sara",
+      "summary": "Old Testament verses this project already lists as echoes of this saying, each joined to the saying’s own verses. The class Typology is the project’s existing label."
+    }
+  ]
+}
