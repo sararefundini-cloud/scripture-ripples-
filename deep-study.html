@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Deep Study — Scripture Ripples</title>
+<meta name="theme-color" content="#f4ead8">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="deep-study.css">
+</head>
+<body data-page="study">
+<a class="skip" href="#study-main">Skip to study</a>
+<header class="top">
+  <p class="brand"><a href="app.html">Scripture Ripples</a></p>
+  <h1>Deep Study</h1>
+  <p class="lede">Search a word, or two topics written as bread + blood. You get the King James verses, the connections already recorded, and any curated study stored in this project. Nothing here calls a paid service.</p>
+</header>
+<main id="study-main">
+  <form id="study-form" role="search">
+    <label for="study-q">Topic</label>
+    <div class="search-row">
+      <input id="study-q" name="q" type="search" enterkeyhint="search" autocomplete="off" placeholder="stoning, or bread + blood">
+      <button type="submit">Search</button>
+    </div>
+  </form>
+  <p class="group-label">Presets</p>
+  <div class="chips" id="presets" aria-label="Presets"></div>
+  <p class="group-label" id="recent-label" hidden>Recent</p>
+  <div class="chips" id="recent" aria-label="Recent searches"></div>
+  <div id="study-out" aria-live="polite"></div>
+</main>
+<footer class="foot">
+  <p>Layout inspired by Drew Black's Scripture Synthesis Engine.</p>
+  <p>Designed by Sara Refundini. The verse text is the public-domain King James Version, read from the copy stored with this site.</p>
+  <p><a href="review.html">Review queue</a> <a href="app.html">Back to the pond</a> <a href="privacy.html">Privacy</a></p>
+</footer>
+<script src="deep-study.js"></script>
+</body>
+</html>

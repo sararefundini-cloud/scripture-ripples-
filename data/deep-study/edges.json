@@ -1,0 +1,4773 @@
+{
+  "schema_version": 1,
+  "edges": [
+    {
+      "id": "edge-lot-moab",
+      "record_type": "edge",
+      "from": "lot",
+      "to": "moab",
+      "relationship": "genealogical",
+      "pattern_id": "lot_moab_ruth",
+      "evidence_class": "TEXT",
+      "source_passages": [
+        "Genesis 19:36",
+        "Genesis 19:37"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Genesis 19:36",
+          "token": "Lot"
+        },
+        {
+          "ref": "Genesis 19:37",
+          "token": "Moab"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "lot",
+        "moab",
+        "ruth"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Proposed chain. Genesis 19:36 says the daughters of Lot were with child by their father. Genesis 19:37 names the son Moab. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-moab-ruth",
+      "record_type": "edge",
+      "from": "moab",
+      "to": "ruth",
+      "relationship": "genealogical",
+      "pattern_id": "lot_moab_ruth",
+      "evidence_class": "TEXT",
+      "source_passages": [
+        "Genesis 19:37",
+        "Ruth 1:4",
+        "Ruth 1:22"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Genesis 19:37",
+          "token": "Moabites"
+        },
+        {
+          "ref": "Ruth 1:4",
+          "token": "Ruth"
+        },
+        {
+          "ref": "Ruth 1:4",
+          "token": "Moab"
+        },
+        {
+          "ref": "Ruth 1:22",
+          "token": "Moabitess"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "lot",
+        "moab",
+        "ruth"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Proposed chain. Genesis 19:37 calls Moab the father of the Moabites. Ruth 1:4 says Ruth was of the women of Moab. Ruth 1:22 calls her the Moabitess. The verses do not say Moab begat Ruth. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-uriah-roster-to-letter",
+      "record_type": "edge",
+      "from": "2 Samuel 23:39",
+      "to": "2 Samuel 11:14",
+      "relationship": "literary_return",
+      "pattern_id": "uriah_literary_loop",
+      "evidence_class": "INFERENCE",
+      "source_passages": [
+        "2 Samuel 23:39",
+        "2 Samuel 11:14"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "2 Samuel 23:39",
+          "token": "Uriah"
+        },
+        {
+          "ref": "2 Samuel 11:14",
+          "token": "David"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "uriah",
+        "david"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Copied from the Bible in a Year note titled A Dante Sandwich, which already calls this return a literary loop. The class is Inference because that note is labeled a literary interpretation. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-uriah-letter-to-roster",
+      "record_type": "edge",
+      "from": "2 Samuel 11:14",
+      "to": "2 Samuel 23:39",
+      "relationship": "literary_return",
+      "pattern_id": "uriah_literary_loop",
+      "evidence_class": "INFERENCE",
+      "source_passages": [
+        "2 Samuel 11:14",
+        "2 Samuel 23:39"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "2 Samuel 11:14",
+          "token": "David"
+        },
+        {
+          "ref": "2 Samuel 23:39",
+          "token": "Uriah"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "uriah",
+        "david"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Copied from the Bible in a Year note titled A Dante Sandwich, which already calls this return a literary loop. The class is Inference because that note is labeled a literary interpretation. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-bread_of_life-Exodus-16-4",
+      "record_type": "edge",
+      "from": "Exodus 16:4",
+      "to": "John 6:35",
+      "relationship": "typological_echo",
+      "pattern_id": "bread_of_life",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Exodus 16:4",
+        "John 6:35",
+        "John 6:41",
+        "John 6:48",
+        "John 6:51"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Exodus 16:4",
+          "token": "bread"
+        },
+        {
+          "ref": "John 6:35",
+          "token": "bread"
+        },
+        {
+          "ref": "John 6:41",
+          "token": "bread"
+        },
+        {
+          "ref": "John 6:48",
+          "token": "bread"
+        },
+        {
+          "ref": "John 6:51",
+          "token": "bread"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "bread",
+        "manna"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the bread of life. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-bread_of_life-Exodus-16-15",
+      "record_type": "edge",
+      "from": "Exodus 16:15",
+      "to": "John 6:35",
+      "relationship": "typological_echo",
+      "pattern_id": "bread_of_life",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Exodus 16:15",
+        "John 6:35",
+        "John 6:41",
+        "John 6:48",
+        "John 6:51"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Exodus 16:15",
+          "token": "manna"
+        },
+        {
+          "ref": "John 6:35",
+          "token": "bread"
+        },
+        {
+          "ref": "John 6:41",
+          "token": "bread"
+        },
+        {
+          "ref": "John 6:48",
+          "token": "bread"
+        },
+        {
+          "ref": "John 6:51",
+          "token": "bread"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "bread",
+        "manna"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the bread of life. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-bread_of_life-Exodus-16-31",
+      "record_type": "edge",
+      "from": "Exodus 16:31",
+      "to": "John 6:35",
+      "relationship": "typological_echo",
+      "pattern_id": "bread_of_life",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Exodus 16:31",
+        "John 6:35",
+        "John 6:41",
+        "John 6:48",
+        "John 6:51"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Exodus 16:31",
+          "token": "Manna"
+        },
+        {
+          "ref": "John 6:35",
+          "token": "bread"
+        },
+        {
+          "ref": "John 6:41",
+          "token": "bread"
+        },
+        {
+          "ref": "John 6:48",
+          "token": "bread"
+        },
+        {
+          "ref": "John 6:51",
+          "token": "bread"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "bread",
+        "manna"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the bread of life. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-bread_of_life-Exodus-16-33",
+      "record_type": "edge",
+      "from": "Exodus 16:33",
+      "to": "John 6:35",
+      "relationship": "typological_echo",
+      "pattern_id": "bread_of_life",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Exodus 16:33",
+        "John 6:35",
+        "John 6:41",
+        "John 6:48",
+        "John 6:51"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Exodus 16:33",
+          "token": "manna"
+        },
+        {
+          "ref": "John 6:35",
+          "token": "bread"
+        },
+        {
+          "ref": "John 6:41",
+          "token": "bread"
+        },
+        {
+          "ref": "John 6:48",
+          "token": "bread"
+        },
+        {
+          "ref": "John 6:51",
+          "token": "bread"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "bread",
+        "manna"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the bread of life. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-bread_of_life-Exodus-16-35",
+      "record_type": "edge",
+      "from": "Exodus 16:35",
+      "to": "John 6:35",
+      "relationship": "typological_echo",
+      "pattern_id": "bread_of_life",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Exodus 16:35",
+        "John 6:35",
+        "John 6:41",
+        "John 6:48",
+        "John 6:51"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Exodus 16:35",
+          "token": "manna"
+        },
+        {
+          "ref": "John 6:35",
+          "token": "bread"
+        },
+        {
+          "ref": "John 6:41",
+          "token": "bread"
+        },
+        {
+          "ref": "John 6:48",
+          "token": "bread"
+        },
+        {
+          "ref": "John 6:51",
+          "token": "bread"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "bread",
+        "manna"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the bread of life. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-bread_of_life-Numbers-11-6",
+      "record_type": "edge",
+      "from": "Numbers 11:6",
+      "to": "John 6:35",
+      "relationship": "typological_echo",
+      "pattern_id": "bread_of_life",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Numbers 11:6",
+        "John 6:35",
+        "John 6:41",
+        "John 6:48",
+        "John 6:51"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Numbers 11:6",
+          "token": "manna"
+        },
+        {
+          "ref": "John 6:35",
+          "token": "bread"
+        },
+        {
+          "ref": "John 6:41",
+          "token": "bread"
+        },
+        {
+          "ref": "John 6:48",
+          "token": "bread"
+        },
+        {
+          "ref": "John 6:51",
+          "token": "bread"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "bread",
+        "manna"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the bread of life. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-bread_of_life-Numbers-11-7",
+      "record_type": "edge",
+      "from": "Numbers 11:7",
+      "to": "John 6:35",
+      "relationship": "typological_echo",
+      "pattern_id": "bread_of_life",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Numbers 11:7",
+        "John 6:35",
+        "John 6:41",
+        "John 6:48",
+        "John 6:51"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Numbers 11:7",
+          "token": "manna"
+        },
+        {
+          "ref": "John 6:35",
+          "token": "bread"
+        },
+        {
+          "ref": "John 6:41",
+          "token": "bread"
+        },
+        {
+          "ref": "John 6:48",
+          "token": "bread"
+        },
+        {
+          "ref": "John 6:51",
+          "token": "bread"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "bread",
+        "manna"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the bread of life. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-bread_of_life-Numbers-11-9",
+      "record_type": "edge",
+      "from": "Numbers 11:9",
+      "to": "John 6:35",
+      "relationship": "typological_echo",
+      "pattern_id": "bread_of_life",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Numbers 11:9",
+        "John 6:35",
+        "John 6:41",
+        "John 6:48",
+        "John 6:51"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Numbers 11:9",
+          "token": "manna"
+        },
+        {
+          "ref": "John 6:35",
+          "token": "bread"
+        },
+        {
+          "ref": "John 6:41",
+          "token": "bread"
+        },
+        {
+          "ref": "John 6:48",
+          "token": "bread"
+        },
+        {
+          "ref": "John 6:51",
+          "token": "bread"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "bread",
+        "manna"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the bread of life. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-bread_of_life-Deuteronomy-8-3",
+      "record_type": "edge",
+      "from": "Deuteronomy 8:3",
+      "to": "John 6:35",
+      "relationship": "typological_echo",
+      "pattern_id": "bread_of_life",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Deuteronomy 8:3",
+        "John 6:35",
+        "John 6:41",
+        "John 6:48",
+        "John 6:51"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Deuteronomy 8:3",
+          "token": "manna"
+        },
+        {
+          "ref": "John 6:35",
+          "token": "bread"
+        },
+        {
+          "ref": "John 6:41",
+          "token": "bread"
+        },
+        {
+          "ref": "John 6:48",
+          "token": "bread"
+        },
+        {
+          "ref": "John 6:51",
+          "token": "bread"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "bread",
+        "manna"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the bread of life. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-bread_of_life-Deuteronomy-8-16",
+      "record_type": "edge",
+      "from": "Deuteronomy 8:16",
+      "to": "John 6:35",
+      "relationship": "typological_echo",
+      "pattern_id": "bread_of_life",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Deuteronomy 8:16",
+        "John 6:35",
+        "John 6:41",
+        "John 6:48",
+        "John 6:51"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Deuteronomy 8:16",
+          "token": "manna"
+        },
+        {
+          "ref": "John 6:35",
+          "token": "bread"
+        },
+        {
+          "ref": "John 6:41",
+          "token": "bread"
+        },
+        {
+          "ref": "John 6:48",
+          "token": "bread"
+        },
+        {
+          "ref": "John 6:51",
+          "token": "bread"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "bread",
+        "manna"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the bread of life. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-bread_of_life-Joshua-5-12",
+      "record_type": "edge",
+      "from": "Joshua 5:12",
+      "to": "John 6:35",
+      "relationship": "typological_echo",
+      "pattern_id": "bread_of_life",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Joshua 5:12",
+        "John 6:35",
+        "John 6:41",
+        "John 6:48",
+        "John 6:51"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Joshua 5:12",
+          "token": "manna"
+        },
+        {
+          "ref": "John 6:35",
+          "token": "bread"
+        },
+        {
+          "ref": "John 6:41",
+          "token": "bread"
+        },
+        {
+          "ref": "John 6:48",
+          "token": "bread"
+        },
+        {
+          "ref": "John 6:51",
+          "token": "bread"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "bread",
+        "manna"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the bread of life. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-bread_of_life-Nehemiah-9-15",
+      "record_type": "edge",
+      "from": "Nehemiah 9:15",
+      "to": "John 6:35",
+      "relationship": "typological_echo",
+      "pattern_id": "bread_of_life",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Nehemiah 9:15",
+        "John 6:35",
+        "John 6:41",
+        "John 6:48",
+        "John 6:51"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Nehemiah 9:15",
+          "token": "bread"
+        },
+        {
+          "ref": "John 6:35",
+          "token": "bread"
+        },
+        {
+          "ref": "John 6:41",
+          "token": "bread"
+        },
+        {
+          "ref": "John 6:48",
+          "token": "bread"
+        },
+        {
+          "ref": "John 6:51",
+          "token": "bread"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "bread",
+        "manna"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the bread of life. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-bread_of_life-Nehemiah-9-20",
+      "record_type": "edge",
+      "from": "Nehemiah 9:20",
+      "to": "John 6:35",
+      "relationship": "typological_echo",
+      "pattern_id": "bread_of_life",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Nehemiah 9:20",
+        "John 6:35",
+        "John 6:41",
+        "John 6:48",
+        "John 6:51"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Nehemiah 9:20",
+          "token": "manna"
+        },
+        {
+          "ref": "John 6:35",
+          "token": "bread"
+        },
+        {
+          "ref": "John 6:41",
+          "token": "bread"
+        },
+        {
+          "ref": "John 6:48",
+          "token": "bread"
+        },
+        {
+          "ref": "John 6:51",
+          "token": "bread"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "bread",
+        "manna"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the bread of life. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-bread_of_life-Psalms-78-24",
+      "record_type": "edge",
+      "from": "Psalms 78:24",
+      "to": "John 6:35",
+      "relationship": "typological_echo",
+      "pattern_id": "bread_of_life",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Psalms 78:24",
+        "John 6:35",
+        "John 6:41",
+        "John 6:48",
+        "John 6:51"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Psalms 78:24",
+          "token": "manna"
+        },
+        {
+          "ref": "John 6:35",
+          "token": "bread"
+        },
+        {
+          "ref": "John 6:41",
+          "token": "bread"
+        },
+        {
+          "ref": "John 6:48",
+          "token": "bread"
+        },
+        {
+          "ref": "John 6:51",
+          "token": "bread"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "bread",
+        "manna"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the bread of life. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-bread_of_life-Psalms-105-40",
+      "record_type": "edge",
+      "from": "Psalms 105:40",
+      "to": "John 6:35",
+      "relationship": "typological_echo",
+      "pattern_id": "bread_of_life",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Psalms 105:40",
+        "John 6:35",
+        "John 6:41",
+        "John 6:48",
+        "John 6:51"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Psalms 105:40",
+          "token": "bread"
+        },
+        {
+          "ref": "John 6:35",
+          "token": "bread"
+        },
+        {
+          "ref": "John 6:41",
+          "token": "bread"
+        },
+        {
+          "ref": "John 6:48",
+          "token": "bread"
+        },
+        {
+          "ref": "John 6:51",
+          "token": "bread"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "bread",
+        "manna"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the bread of life. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-light_of_the_world-Genesis-1-3",
+      "record_type": "edge",
+      "from": "Genesis 1:3",
+      "to": "John 8:12",
+      "relationship": "typological_echo",
+      "pattern_id": "light_of_the_world",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Genesis 1:3",
+        "John 8:12",
+        "John 9:5"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Genesis 1:3",
+          "token": "light"
+        },
+        {
+          "ref": "John 8:12",
+          "token": "light"
+        },
+        {
+          "ref": "John 9:5",
+          "token": "light"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "light"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the light of the world. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-light_of_the_world-Psalms-18-28",
+      "record_type": "edge",
+      "from": "Psalms 18:28",
+      "to": "John 8:12",
+      "relationship": "typological_echo",
+      "pattern_id": "light_of_the_world",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Psalms 18:28",
+        "John 8:12",
+        "John 9:5"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Psalms 18:28",
+          "token": "light"
+        },
+        {
+          "ref": "John 8:12",
+          "token": "light"
+        },
+        {
+          "ref": "John 9:5",
+          "token": "light"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "light"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the light of the world. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-light_of_the_world-Psalms-27-1",
+      "record_type": "edge",
+      "from": "Psalms 27:1",
+      "to": "John 8:12",
+      "relationship": "typological_echo",
+      "pattern_id": "light_of_the_world",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Psalms 27:1",
+        "John 8:12",
+        "John 9:5"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Psalms 27:1",
+          "token": "light"
+        },
+        {
+          "ref": "John 8:12",
+          "token": "light"
+        },
+        {
+          "ref": "John 9:5",
+          "token": "light"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "light"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the light of the world. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-light_of_the_world-Psalms-36-9",
+      "record_type": "edge",
+      "from": "Psalms 36:9",
+      "to": "John 8:12",
+      "relationship": "typological_echo",
+      "pattern_id": "light_of_the_world",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Psalms 36:9",
+        "John 8:12",
+        "John 9:5"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Psalms 36:9",
+          "token": "light"
+        },
+        {
+          "ref": "John 8:12",
+          "token": "light"
+        },
+        {
+          "ref": "John 9:5",
+          "token": "light"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "light"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the light of the world. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-light_of_the_world-Isaiah-9-2",
+      "record_type": "edge",
+      "from": "Isaiah 9:2",
+      "to": "John 8:12",
+      "relationship": "typological_echo",
+      "pattern_id": "light_of_the_world",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Isaiah 9:2",
+        "John 8:12",
+        "John 9:5"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Isaiah 9:2",
+          "token": "light"
+        },
+        {
+          "ref": "John 8:12",
+          "token": "light"
+        },
+        {
+          "ref": "John 9:5",
+          "token": "light"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "light"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the light of the world. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-light_of_the_world-Isaiah-42-6",
+      "record_type": "edge",
+      "from": "Isaiah 42:6",
+      "to": "John 8:12",
+      "relationship": "typological_echo",
+      "pattern_id": "light_of_the_world",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Isaiah 42:6",
+        "John 8:12",
+        "John 9:5"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Isaiah 42:6",
+          "token": "light"
+        },
+        {
+          "ref": "John 8:12",
+          "token": "light"
+        },
+        {
+          "ref": "John 9:5",
+          "token": "light"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "light"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the light of the world. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-light_of_the_world-Isaiah-49-6",
+      "record_type": "edge",
+      "from": "Isaiah 49:6",
+      "to": "John 8:12",
+      "relationship": "typological_echo",
+      "pattern_id": "light_of_the_world",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Isaiah 49:6",
+        "John 8:12",
+        "John 9:5"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Isaiah 49:6",
+          "token": "light"
+        },
+        {
+          "ref": "John 8:12",
+          "token": "light"
+        },
+        {
+          "ref": "John 9:5",
+          "token": "light"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "light"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the light of the world. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-light_of_the_world-Isaiah-60-1",
+      "record_type": "edge",
+      "from": "Isaiah 60:1",
+      "to": "John 8:12",
+      "relationship": "typological_echo",
+      "pattern_id": "light_of_the_world",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Isaiah 60:1",
+        "John 8:12",
+        "John 9:5"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Isaiah 60:1",
+          "token": "light"
+        },
+        {
+          "ref": "John 8:12",
+          "token": "light"
+        },
+        {
+          "ref": "John 9:5",
+          "token": "light"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "light"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the light of the world. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-light_of_the_world-Isaiah-60-19",
+      "record_type": "edge",
+      "from": "Isaiah 60:19",
+      "to": "John 8:12",
+      "relationship": "typological_echo",
+      "pattern_id": "light_of_the_world",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Isaiah 60:19",
+        "John 8:12",
+        "John 9:5"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Isaiah 60:19",
+          "token": "light"
+        },
+        {
+          "ref": "John 8:12",
+          "token": "light"
+        },
+        {
+          "ref": "John 9:5",
+          "token": "light"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "light"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the light of the world. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-light_of_the_world-Isaiah-60-20",
+      "record_type": "edge",
+      "from": "Isaiah 60:20",
+      "to": "John 8:12",
+      "relationship": "typological_echo",
+      "pattern_id": "light_of_the_world",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Isaiah 60:20",
+        "John 8:12",
+        "John 9:5"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Isaiah 60:20",
+          "token": "light"
+        },
+        {
+          "ref": "John 8:12",
+          "token": "light"
+        },
+        {
+          "ref": "John 9:5",
+          "token": "light"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "light"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the light of the world. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-light_of_the_world-Micah-7-8",
+      "record_type": "edge",
+      "from": "Micah 7:8",
+      "to": "John 8:12",
+      "relationship": "typological_echo",
+      "pattern_id": "light_of_the_world",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Micah 7:8",
+        "John 8:12",
+        "John 9:5"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Micah 7:8",
+          "token": "light"
+        },
+        {
+          "ref": "John 8:12",
+          "token": "light"
+        },
+        {
+          "ref": "John 9:5",
+          "token": "light"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "light"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the light of the world. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-the_door-Genesis-28-17",
+      "record_type": "edge",
+      "from": "Genesis 28:17",
+      "to": "John 10:7",
+      "relationship": "typological_echo",
+      "pattern_id": "the_door",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Genesis 28:17",
+        "John 10:7",
+        "John 10:9"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Genesis 28:17",
+          "token": "afraid"
+        },
+        {
+          "ref": "John 10:7",
+          "token": "door"
+        },
+        {
+          "ref": "John 10:9",
+          "token": "door"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "door",
+        "sheep"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the door. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-the_door-Psalms-24-7",
+      "record_type": "edge",
+      "from": "Psalms 24:7",
+      "to": "John 10:7",
+      "relationship": "typological_echo",
+      "pattern_id": "the_door",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Psalms 24:7",
+        "John 10:7",
+        "John 10:9"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Psalms 24:7",
+          "token": "Lift"
+        },
+        {
+          "ref": "John 10:7",
+          "token": "door"
+        },
+        {
+          "ref": "John 10:9",
+          "token": "door"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "door",
+        "sheep"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the door. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-the_door-Psalms-24-9",
+      "record_type": "edge",
+      "from": "Psalms 24:9",
+      "to": "John 10:7",
+      "relationship": "typological_echo",
+      "pattern_id": "the_door",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Psalms 24:9",
+        "John 10:7",
+        "John 10:9"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Psalms 24:9",
+          "token": "Lift"
+        },
+        {
+          "ref": "John 10:7",
+          "token": "door"
+        },
+        {
+          "ref": "John 10:9",
+          "token": "door"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "door",
+        "sheep"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the door. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-the_door-Psalms-118-20",
+      "record_type": "edge",
+      "from": "Psalms 118:20",
+      "to": "John 10:7",
+      "relationship": "typological_echo",
+      "pattern_id": "the_door",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Psalms 118:20",
+        "John 10:7",
+        "John 10:9"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Psalms 118:20",
+          "token": "gate"
+        },
+        {
+          "ref": "John 10:7",
+          "token": "door"
+        },
+        {
+          "ref": "John 10:9",
+          "token": "door"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "door",
+        "sheep"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the door. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-the_good_shepherd-Genesis-49-24",
+      "record_type": "edge",
+      "from": "Genesis 49:24",
+      "to": "John 10:11",
+      "relationship": "typological_echo",
+      "pattern_id": "the_good_shepherd",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Genesis 49:24",
+        "John 10:11",
+        "John 10:14"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Genesis 49:24",
+          "token": "shepherd"
+        },
+        {
+          "ref": "John 10:11",
+          "token": "shepherd"
+        },
+        {
+          "ref": "John 10:14",
+          "token": "shepherd"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "sheep",
+        "shepherd"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the good shepherd. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-the_good_shepherd-Psalms-23-1",
+      "record_type": "edge",
+      "from": "Psalms 23:1",
+      "to": "John 10:11",
+      "relationship": "typological_echo",
+      "pattern_id": "the_good_shepherd",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Psalms 23:1",
+        "John 10:11",
+        "John 10:14"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Psalms 23:1",
+          "token": "shepherd"
+        },
+        {
+          "ref": "John 10:11",
+          "token": "shepherd"
+        },
+        {
+          "ref": "John 10:14",
+          "token": "shepherd"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "sheep",
+        "shepherd"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the good shepherd. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-the_good_shepherd-Psalms-80-1",
+      "record_type": "edge",
+      "from": "Psalms 80:1",
+      "to": "John 10:11",
+      "relationship": "typological_echo",
+      "pattern_id": "the_good_shepherd",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Psalms 80:1",
+        "John 10:11",
+        "John 10:14"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Psalms 80:1",
+          "token": "Shepherd"
+        },
+        {
+          "ref": "John 10:11",
+          "token": "shepherd"
+        },
+        {
+          "ref": "John 10:14",
+          "token": "shepherd"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "sheep",
+        "shepherd"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the good shepherd. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-the_good_shepherd-Isaiah-40-11",
+      "record_type": "edge",
+      "from": "Isaiah 40:11",
+      "to": "John 10:11",
+      "relationship": "typological_echo",
+      "pattern_id": "the_good_shepherd",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Isaiah 40:11",
+        "John 10:11",
+        "John 10:14"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Isaiah 40:11",
+          "token": "shepherd"
+        },
+        {
+          "ref": "John 10:11",
+          "token": "shepherd"
+        },
+        {
+          "ref": "John 10:14",
+          "token": "shepherd"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "sheep",
+        "shepherd"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the good shepherd. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-the_good_shepherd-Jeremiah-23-4",
+      "record_type": "edge",
+      "from": "Jeremiah 23:4",
+      "to": "John 10:11",
+      "relationship": "typological_echo",
+      "pattern_id": "the_good_shepherd",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Jeremiah 23:4",
+        "John 10:11",
+        "John 10:14"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Jeremiah 23:4",
+          "token": "shepherds"
+        },
+        {
+          "ref": "John 10:11",
+          "token": "shepherd"
+        },
+        {
+          "ref": "John 10:14",
+          "token": "shepherd"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "sheep",
+        "shepherd"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the good shepherd. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-the_good_shepherd-Ezekiel-34-11",
+      "record_type": "edge",
+      "from": "Ezekiel 34:11",
+      "to": "John 10:11",
+      "relationship": "typological_echo",
+      "pattern_id": "the_good_shepherd",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Ezekiel 34:11",
+        "John 10:11",
+        "John 10:14"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Ezekiel 34:11",
+          "token": "sheep"
+        },
+        {
+          "ref": "John 10:11",
+          "token": "shepherd"
+        },
+        {
+          "ref": "John 10:14",
+          "token": "shepherd"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "sheep",
+        "shepherd"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the good shepherd. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-the_good_shepherd-Ezekiel-34-15",
+      "record_type": "edge",
+      "from": "Ezekiel 34:15",
+      "to": "John 10:11",
+      "relationship": "typological_echo",
+      "pattern_id": "the_good_shepherd",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Ezekiel 34:15",
+        "John 10:11",
+        "John 10:14"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Ezekiel 34:15",
+          "token": "feed"
+        },
+        {
+          "ref": "John 10:11",
+          "token": "shepherd"
+        },
+        {
+          "ref": "John 10:14",
+          "token": "shepherd"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "sheep",
+        "shepherd"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the good shepherd. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-the_good_shepherd-Ezekiel-34-16",
+      "record_type": "edge",
+      "from": "Ezekiel 34:16",
+      "to": "John 10:11",
+      "relationship": "typological_echo",
+      "pattern_id": "the_good_shepherd",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Ezekiel 34:16",
+        "John 10:11",
+        "John 10:14"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Ezekiel 34:16",
+          "token": "seek"
+        },
+        {
+          "ref": "John 10:11",
+          "token": "shepherd"
+        },
+        {
+          "ref": "John 10:14",
+          "token": "shepherd"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "sheep",
+        "shepherd"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the good shepherd. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-the_good_shepherd-Ezekiel-34-23",
+      "record_type": "edge",
+      "from": "Ezekiel 34:23",
+      "to": "John 10:11",
+      "relationship": "typological_echo",
+      "pattern_id": "the_good_shepherd",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Ezekiel 34:23",
+        "John 10:11",
+        "John 10:14"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Ezekiel 34:23",
+          "token": "shepherd"
+        },
+        {
+          "ref": "John 10:11",
+          "token": "shepherd"
+        },
+        {
+          "ref": "John 10:14",
+          "token": "shepherd"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "sheep",
+        "shepherd"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the good shepherd. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-the_good_shepherd-Ezekiel-37-24",
+      "record_type": "edge",
+      "from": "Ezekiel 37:24",
+      "to": "John 10:11",
+      "relationship": "typological_echo",
+      "pattern_id": "the_good_shepherd",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Ezekiel 37:24",
+        "John 10:11",
+        "John 10:14"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Ezekiel 37:24",
+          "token": "shepherd"
+        },
+        {
+          "ref": "John 10:11",
+          "token": "shepherd"
+        },
+        {
+          "ref": "John 10:14",
+          "token": "shepherd"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "sheep",
+        "shepherd"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the good shepherd. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-resurrection_and_life-Deuteronomy-32-39",
+      "record_type": "edge",
+      "from": "Deuteronomy 32:39",
+      "to": "John 11:25",
+      "relationship": "typological_echo",
+      "pattern_id": "resurrection_and_life",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Deuteronomy 32:39",
+        "John 11:25"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Deuteronomy 32:39",
+          "token": "even"
+        },
+        {
+          "ref": "John 11:25",
+          "token": "resurrection"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "resurrection",
+        "death"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the resurrection, and the life. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-resurrection_and_life-1-Samuel-2-6",
+      "record_type": "edge",
+      "from": "1 Samuel 2:6",
+      "to": "John 11:25",
+      "relationship": "typological_echo",
+      "pattern_id": "resurrection_and_life",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "1 Samuel 2:6",
+        "John 11:25"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "1 Samuel 2:6",
+          "token": "LORD"
+        },
+        {
+          "ref": "John 11:25",
+          "token": "resurrection"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "resurrection",
+        "death"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the resurrection, and the life. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-resurrection_and_life-Job-19-25",
+      "record_type": "edge",
+      "from": "Job 19:25",
+      "to": "John 11:25",
+      "relationship": "typological_echo",
+      "pattern_id": "resurrection_and_life",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Job 19:25",
+        "John 11:25"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Job 19:25",
+          "token": "know"
+        },
+        {
+          "ref": "John 11:25",
+          "token": "resurrection"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "resurrection",
+        "death"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the resurrection, and the life. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-resurrection_and_life-Psalms-16-10",
+      "record_type": "edge",
+      "from": "Psalms 16:10",
+      "to": "John 11:25",
+      "relationship": "typological_echo",
+      "pattern_id": "resurrection_and_life",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Psalms 16:10",
+        "John 11:25"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Psalms 16:10",
+          "token": "wilt"
+        },
+        {
+          "ref": "John 11:25",
+          "token": "resurrection"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "resurrection",
+        "death"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the resurrection, and the life. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-resurrection_and_life-Isaiah-26-19",
+      "record_type": "edge",
+      "from": "Isaiah 26:19",
+      "to": "John 11:25",
+      "relationship": "typological_echo",
+      "pattern_id": "resurrection_and_life",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Isaiah 26:19",
+        "John 11:25"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Isaiah 26:19",
+          "token": "dead"
+        },
+        {
+          "ref": "John 11:25",
+          "token": "resurrection"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "resurrection",
+        "death"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the resurrection, and the life. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-resurrection_and_life-Ezekiel-37-12",
+      "record_type": "edge",
+      "from": "Ezekiel 37:12",
+      "to": "John 11:25",
+      "relationship": "typological_echo",
+      "pattern_id": "resurrection_and_life",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Ezekiel 37:12",
+        "John 11:25"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Ezekiel 37:12",
+          "token": "Therefore"
+        },
+        {
+          "ref": "John 11:25",
+          "token": "resurrection"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "resurrection",
+        "death"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the resurrection, and the life. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-resurrection_and_life-Ezekiel-37-13",
+      "record_type": "edge",
+      "from": "Ezekiel 37:13",
+      "to": "John 11:25",
+      "relationship": "typological_echo",
+      "pattern_id": "resurrection_and_life",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Ezekiel 37:13",
+        "John 11:25"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Ezekiel 37:13",
+          "token": "know"
+        },
+        {
+          "ref": "John 11:25",
+          "token": "resurrection"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "resurrection",
+        "death"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the resurrection, and the life. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-resurrection_and_life-Daniel-12-2",
+      "record_type": "edge",
+      "from": "Daniel 12:2",
+      "to": "John 11:25",
+      "relationship": "typological_echo",
+      "pattern_id": "resurrection_and_life",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Daniel 12:2",
+        "John 11:25"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Daniel 12:2",
+          "token": "many"
+        },
+        {
+          "ref": "John 11:25",
+          "token": "resurrection"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "resurrection",
+        "death"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the resurrection, and the life. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-resurrection_and_life-Hosea-13-14",
+      "record_type": "edge",
+      "from": "Hosea 13:14",
+      "to": "John 11:25",
+      "relationship": "typological_echo",
+      "pattern_id": "resurrection_and_life",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Hosea 13:14",
+        "John 11:25"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Hosea 13:14",
+          "token": "death"
+        },
+        {
+          "ref": "John 11:25",
+          "token": "resurrection"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "resurrection",
+        "death"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the resurrection, and the life. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-way_truth_life-Deuteronomy-32-4",
+      "record_type": "edge",
+      "from": "Deuteronomy 32:4",
+      "to": "John 14:6",
+      "relationship": "typological_echo",
+      "pattern_id": "way_truth_life",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Deuteronomy 32:4",
+        "John 14:6"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Deuteronomy 32:4",
+          "token": "Rock"
+        },
+        {
+          "ref": "John 14:6",
+          "token": "Jesus"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "way",
+        "path"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the way, the truth, and the life. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-way_truth_life-Psalms-16-11",
+      "record_type": "edge",
+      "from": "Psalms 16:11",
+      "to": "John 14:6",
+      "relationship": "typological_echo",
+      "pattern_id": "way_truth_life",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Psalms 16:11",
+        "John 14:6"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Psalms 16:11",
+          "token": "path"
+        },
+        {
+          "ref": "John 14:6",
+          "token": "Jesus"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "way",
+        "path"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the way, the truth, and the life. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-way_truth_life-Psalms-31-5",
+      "record_type": "edge",
+      "from": "Psalms 31:5",
+      "to": "John 14:6",
+      "relationship": "typological_echo",
+      "pattern_id": "way_truth_life",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Psalms 31:5",
+        "John 14:6"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Psalms 31:5",
+          "token": "thine"
+        },
+        {
+          "ref": "John 14:6",
+          "token": "Jesus"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "way",
+        "path"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the way, the truth, and the life. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-way_truth_life-Isaiah-30-21",
+      "record_type": "edge",
+      "from": "Isaiah 30:21",
+      "to": "John 14:6",
+      "relationship": "typological_echo",
+      "pattern_id": "way_truth_life",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Isaiah 30:21",
+        "John 14:6"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Isaiah 30:21",
+          "token": "thine"
+        },
+        {
+          "ref": "John 14:6",
+          "token": "Jesus"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "way",
+        "path"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the way, the truth, and the life. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-way_truth_life-Isaiah-35-8",
+      "record_type": "edge",
+      "from": "Isaiah 35:8",
+      "to": "John 14:6",
+      "relationship": "typological_echo",
+      "pattern_id": "way_truth_life",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Isaiah 35:8",
+        "John 14:6"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Isaiah 35:8",
+          "token": "highway"
+        },
+        {
+          "ref": "John 14:6",
+          "token": "Jesus"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "way",
+        "path"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the way, the truth, and the life. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-way_truth_life-Isaiah-40-3",
+      "record_type": "edge",
+      "from": "Isaiah 40:3",
+      "to": "John 14:6",
+      "relationship": "typological_echo",
+      "pattern_id": "way_truth_life",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Isaiah 40:3",
+        "John 14:6"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Isaiah 40:3",
+          "token": "voice"
+        },
+        {
+          "ref": "John 14:6",
+          "token": "Jesus"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "way",
+        "path"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the way, the truth, and the life. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-way_truth_life-Isaiah-65-16",
+      "record_type": "edge",
+      "from": "Isaiah 65:16",
+      "to": "John 14:6",
+      "relationship": "typological_echo",
+      "pattern_id": "way_truth_life",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Isaiah 65:16",
+        "John 14:6"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Isaiah 65:16",
+          "token": "blesseth"
+        },
+        {
+          "ref": "John 14:6",
+          "token": "Jesus"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "way",
+        "path"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the way, the truth, and the life. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-way_truth_life-Jeremiah-6-16",
+      "record_type": "edge",
+      "from": "Jeremiah 6:16",
+      "to": "John 14:6",
+      "relationship": "typological_echo",
+      "pattern_id": "way_truth_life",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Jeremiah 6:16",
+        "John 14:6"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Jeremiah 6:16",
+          "token": "Thus"
+        },
+        {
+          "ref": "John 14:6",
+          "token": "Jesus"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "way",
+        "path"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the way, the truth, and the life. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-way_truth_life-Proverbs-4-18",
+      "record_type": "edge",
+      "from": "Proverbs 4:18",
+      "to": "John 14:6",
+      "relationship": "typological_echo",
+      "pattern_id": "way_truth_life",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Proverbs 4:18",
+        "John 14:6"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Proverbs 4:18",
+          "token": "path"
+        },
+        {
+          "ref": "John 14:6",
+          "token": "Jesus"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "way",
+        "path"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the way, the truth, and the life. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-the_true_vine-Psalms-80-8",
+      "record_type": "edge",
+      "from": "Psalms 80:8",
+      "to": "John 15:1",
+      "relationship": "typological_echo",
+      "pattern_id": "the_true_vine",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Psalms 80:8",
+        "John 15:1",
+        "John 15:5"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Psalms 80:8",
+          "token": "vine"
+        },
+        {
+          "ref": "John 15:1",
+          "token": "vine"
+        },
+        {
+          "ref": "John 15:5",
+          "token": "vine"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "vine",
+        "wine"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the true vine. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-the_true_vine-Psalms-80-14",
+      "record_type": "edge",
+      "from": "Psalms 80:14",
+      "to": "John 15:1",
+      "relationship": "typological_echo",
+      "pattern_id": "the_true_vine",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Psalms 80:14",
+        "John 15:1",
+        "John 15:5"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Psalms 80:14",
+          "token": "vine"
+        },
+        {
+          "ref": "John 15:1",
+          "token": "vine"
+        },
+        {
+          "ref": "John 15:5",
+          "token": "vine"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "vine",
+        "wine"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the true vine. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-the_true_vine-Psalms-80-15",
+      "record_type": "edge",
+      "from": "Psalms 80:15",
+      "to": "John 15:1",
+      "relationship": "typological_echo",
+      "pattern_id": "the_true_vine",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Psalms 80:15",
+        "John 15:1",
+        "John 15:5"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Psalms 80:15",
+          "token": "vineyard"
+        },
+        {
+          "ref": "John 15:1",
+          "token": "vine"
+        },
+        {
+          "ref": "John 15:5",
+          "token": "vine"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "vine",
+        "wine"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the true vine. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-the_true_vine-Isaiah-5-1",
+      "record_type": "edge",
+      "from": "Isaiah 5:1",
+      "to": "John 15:1",
+      "relationship": "typological_echo",
+      "pattern_id": "the_true_vine",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Isaiah 5:1",
+        "John 15:1",
+        "John 15:5"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Isaiah 5:1",
+          "token": "sing"
+        },
+        {
+          "ref": "John 15:1",
+          "token": "vine"
+        },
+        {
+          "ref": "John 15:5",
+          "token": "vine"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "vine",
+        "wine"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the true vine. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-the_true_vine-Isaiah-5-7",
+      "record_type": "edge",
+      "from": "Isaiah 5:7",
+      "to": "John 15:1",
+      "relationship": "typological_echo",
+      "pattern_id": "the_true_vine",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Isaiah 5:7",
+        "John 15:1",
+        "John 15:5"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Isaiah 5:7",
+          "token": "vineyard"
+        },
+        {
+          "ref": "John 15:1",
+          "token": "vine"
+        },
+        {
+          "ref": "John 15:5",
+          "token": "vine"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "vine",
+        "wine"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the true vine. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-the_true_vine-Jeremiah-2-21",
+      "record_type": "edge",
+      "from": "Jeremiah 2:21",
+      "to": "John 15:1",
+      "relationship": "typological_echo",
+      "pattern_id": "the_true_vine",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Jeremiah 2:21",
+        "John 15:1",
+        "John 15:5"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Jeremiah 2:21",
+          "token": "vine"
+        },
+        {
+          "ref": "John 15:1",
+          "token": "vine"
+        },
+        {
+          "ref": "John 15:5",
+          "token": "vine"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "vine",
+        "wine"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the true vine. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-the_true_vine-Ezekiel-15-2",
+      "record_type": "edge",
+      "from": "Ezekiel 15:2",
+      "to": "John 15:1",
+      "relationship": "typological_echo",
+      "pattern_id": "the_true_vine",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Ezekiel 15:2",
+        "John 15:1",
+        "John 15:5"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Ezekiel 15:2",
+          "token": "vine"
+        },
+        {
+          "ref": "John 15:1",
+          "token": "vine"
+        },
+        {
+          "ref": "John 15:5",
+          "token": "vine"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "vine",
+        "wine"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the true vine. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-the_true_vine-Ezekiel-15-6",
+      "record_type": "edge",
+      "from": "Ezekiel 15:6",
+      "to": "John 15:1",
+      "relationship": "typological_echo",
+      "pattern_id": "the_true_vine",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Ezekiel 15:6",
+        "John 15:1",
+        "John 15:5"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Ezekiel 15:6",
+          "token": "vine"
+        },
+        {
+          "ref": "John 15:1",
+          "token": "vine"
+        },
+        {
+          "ref": "John 15:5",
+          "token": "vine"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "vine",
+        "wine"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the true vine. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-the_true_vine-Hosea-10-1",
+      "record_type": "edge",
+      "from": "Hosea 10:1",
+      "to": "John 15:1",
+      "relationship": "typological_echo",
+      "pattern_id": "the_true_vine",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Hosea 10:1",
+        "John 15:1",
+        "John 15:5"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Hosea 10:1",
+          "token": "vine"
+        },
+        {
+          "ref": "John 15:1",
+          "token": "vine"
+        },
+        {
+          "ref": "John 15:5",
+          "token": "vine"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "vine",
+        "wine"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for I am the true vine. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-before_abraham-Exodus-3-14",
+      "record_type": "edge",
+      "from": "Exodus 3:14",
+      "to": "John 8:58",
+      "relationship": "typological_echo",
+      "pattern_id": "before_abraham",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Exodus 3:14",
+        "John 8:58"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Exodus 3:14",
+          "token": "Moses"
+        },
+        {
+          "ref": "John 8:58",
+          "token": "Abraham"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "abraham"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for Before Abraham was, I am. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-before_abraham-Deuteronomy-32-39",
+      "record_type": "edge",
+      "from": "Deuteronomy 32:39",
+      "to": "John 8:58",
+      "relationship": "typological_echo",
+      "pattern_id": "before_abraham",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Deuteronomy 32:39",
+        "John 8:58"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Deuteronomy 32:39",
+          "token": "even"
+        },
+        {
+          "ref": "John 8:58",
+          "token": "Abraham"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "abraham"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for Before Abraham was, I am. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-before_abraham-Isaiah-41-4",
+      "record_type": "edge",
+      "from": "Isaiah 41:4",
+      "to": "John 8:58",
+      "relationship": "typological_echo",
+      "pattern_id": "before_abraham",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Isaiah 41:4",
+        "John 8:58"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Isaiah 41:4",
+          "token": "hath"
+        },
+        {
+          "ref": "John 8:58",
+          "token": "Abraham"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "abraham"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for Before Abraham was, I am. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-before_abraham-Isaiah-43-10",
+      "record_type": "edge",
+      "from": "Isaiah 43:10",
+      "to": "John 8:58",
+      "relationship": "typological_echo",
+      "pattern_id": "before_abraham",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Isaiah 43:10",
+        "John 8:58"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Isaiah 43:10",
+          "token": "witnesses"
+        },
+        {
+          "ref": "John 8:58",
+          "token": "Abraham"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "abraham"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for Before Abraham was, I am. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-before_abraham-Isaiah-43-13",
+      "record_type": "edge",
+      "from": "Isaiah 43:13",
+      "to": "John 8:58",
+      "relationship": "typological_echo",
+      "pattern_id": "before_abraham",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Isaiah 43:13",
+        "John 8:58"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Isaiah 43:13",
+          "token": "before"
+        },
+        {
+          "ref": "John 8:58",
+          "token": "Abraham"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "abraham"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for Before Abraham was, I am. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-before_abraham-Isaiah-43-25",
+      "record_type": "edge",
+      "from": "Isaiah 43:25",
+      "to": "John 8:58",
+      "relationship": "typological_echo",
+      "pattern_id": "before_abraham",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Isaiah 43:25",
+        "John 8:58"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Isaiah 43:25",
+          "token": "even"
+        },
+        {
+          "ref": "John 8:58",
+          "token": "Abraham"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "abraham"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for Before Abraham was, I am. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-before_abraham-Isaiah-46-4",
+      "record_type": "edge",
+      "from": "Isaiah 46:4",
+      "to": "John 8:58",
+      "relationship": "typological_echo",
+      "pattern_id": "before_abraham",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Isaiah 46:4",
+        "John 8:58"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Isaiah 46:4",
+          "token": "even"
+        },
+        {
+          "ref": "John 8:58",
+          "token": "Abraham"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "abraham"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for Before Abraham was, I am. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-before_abraham-Isaiah-48-12",
+      "record_type": "edge",
+      "from": "Isaiah 48:12",
+      "to": "John 8:58",
+      "relationship": "typological_echo",
+      "pattern_id": "before_abraham",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Isaiah 48:12",
+        "John 8:58"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Isaiah 48:12",
+          "token": "Hearken"
+        },
+        {
+          "ref": "John 8:58",
+          "token": "Abraham"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "abraham"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for Before Abraham was, I am. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-before_abraham-Isaiah-51-12",
+      "record_type": "edge",
+      "from": "Isaiah 51:12",
+      "to": "John 8:58",
+      "relationship": "typological_echo",
+      "pattern_id": "before_abraham",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Isaiah 51:12",
+        "John 8:58"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Isaiah 51:12",
+          "token": "even"
+        },
+        {
+          "ref": "John 8:58",
+          "token": "Abraham"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "abraham"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for Before Abraham was, I am. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-echo-before_abraham-Isaiah-52-6",
+      "record_type": "edge",
+      "from": "Isaiah 52:6",
+      "to": "John 8:58",
+      "relationship": "typological_echo",
+      "pattern_id": "before_abraham",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Isaiah 52:6",
+        "John 8:58"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Isaiah 52:6",
+          "token": "Therefore"
+        },
+        {
+          "ref": "John 8:58",
+          "token": "Abraham"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "abraham"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing echo list for Before Abraham was, I am. The evidence class Typology is the label already on that list. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-rock-Genesis-49-24",
+      "record_type": "edge",
+      "from": "Genesis 49:24",
+      "to": "Rock / Stones",
+      "relationship": "rock_connection",
+      "pattern_id": "rock",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Genesis 49:24"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Genesis 49:24",
+          "token": "stone"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "rock",
+        "stone",
+        "stones"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing rock connection list (God as Rock / Stone). Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-rock-Deuteronomy-32-4",
+      "record_type": "edge",
+      "from": "Deuteronomy 32:4",
+      "to": "Rock / Stones",
+      "relationship": "rock_connection",
+      "pattern_id": "rock",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Deuteronomy 32:4"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Deuteronomy 32:4",
+          "token": "Rock"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "rock",
+        "stone",
+        "stones"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing rock connection list (God as Rock / Stone). Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-rock-Deuteronomy-32-15",
+      "record_type": "edge",
+      "from": "Deuteronomy 32:15",
+      "to": "Rock / Stones",
+      "relationship": "rock_connection",
+      "pattern_id": "rock",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Deuteronomy 32:15"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Deuteronomy 32:15",
+          "token": "Rock"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "rock",
+        "stone",
+        "stones"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing rock connection list (God as Rock / Stone). Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-rock-Deuteronomy-32-18",
+      "record_type": "edge",
+      "from": "Deuteronomy 32:18",
+      "to": "Rock / Stones",
+      "relationship": "rock_connection",
+      "pattern_id": "rock",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Deuteronomy 32:18"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Deuteronomy 32:18",
+          "token": "Rock"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "rock",
+        "stone",
+        "stones"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing rock connection list (God as Rock / Stone). Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-rock-Deuteronomy-32-30",
+      "record_type": "edge",
+      "from": "Deuteronomy 32:30",
+      "to": "Rock / Stones",
+      "relationship": "rock_connection",
+      "pattern_id": "rock",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Deuteronomy 32:30"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Deuteronomy 32:30",
+          "token": "Rock"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "rock",
+        "stone",
+        "stones"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing rock connection list (God as Rock / Stone). Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-rock-Deuteronomy-32-31",
+      "record_type": "edge",
+      "from": "Deuteronomy 32:31",
+      "to": "Rock / Stones",
+      "relationship": "rock_connection",
+      "pattern_id": "rock",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Deuteronomy 32:31"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Deuteronomy 32:31",
+          "token": "rock"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "rock",
+        "stone",
+        "stones"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing rock connection list (God as Rock / Stone). Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-rock-Deuteronomy-32-37",
+      "record_type": "edge",
+      "from": "Deuteronomy 32:37",
+      "to": "Rock / Stones",
+      "relationship": "rock_connection",
+      "pattern_id": "rock",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Deuteronomy 32:37"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Deuteronomy 32:37",
+          "token": "rock"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "rock",
+        "stone",
+        "stones"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing rock connection list (God as Rock / Stone). Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-rock-1-Samuel-2-2",
+      "record_type": "edge",
+      "from": "1 Samuel 2:2",
+      "to": "Rock / Stones",
+      "relationship": "rock_connection",
+      "pattern_id": "rock",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "1 Samuel 2:2"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "1 Samuel 2:2",
+          "token": "rock"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "rock",
+        "stone",
+        "stones"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing rock connection list (God as Rock / Stone). Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-rock-2-Samuel-22-2",
+      "record_type": "edge",
+      "from": "2 Samuel 22:2",
+      "to": "Rock / Stones",
+      "relationship": "rock_connection",
+      "pattern_id": "rock",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "2 Samuel 22:2"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "2 Samuel 22:2",
+          "token": "rock"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "rock",
+        "stone",
+        "stones"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing rock connection list (God as Rock / Stone). Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-rock-2-Samuel-22-3",
+      "record_type": "edge",
+      "from": "2 Samuel 22:3",
+      "to": "Rock / Stones",
+      "relationship": "rock_connection",
+      "pattern_id": "rock",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "2 Samuel 22:3"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "2 Samuel 22:3",
+          "token": "rock"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "rock",
+        "stone",
+        "stones"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing rock connection list (God as Rock / Stone). Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-rock-2-Samuel-22-32",
+      "record_type": "edge",
+      "from": "2 Samuel 22:32",
+      "to": "Rock / Stones",
+      "relationship": "rock_connection",
+      "pattern_id": "rock",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "2 Samuel 22:32"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "2 Samuel 22:32",
+          "token": "rock"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "rock",
+        "stone",
+        "stones"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing rock connection list (God as Rock / Stone). Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-rock-2-Samuel-22-47",
+      "record_type": "edge",
+      "from": "2 Samuel 22:47",
+      "to": "Rock / Stones",
+      "relationship": "rock_connection",
+      "pattern_id": "rock",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "2 Samuel 22:47"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "2 Samuel 22:47",
+          "token": "rock"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "rock",
+        "stone",
+        "stones"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing rock connection list (God as Rock / Stone). Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-rock-2-Samuel-23-3",
+      "record_type": "edge",
+      "from": "2 Samuel 23:3",
+      "to": "Rock / Stones",
+      "relationship": "rock_connection",
+      "pattern_id": "rock",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "2 Samuel 23:3"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "2 Samuel 23:3",
+          "token": "Rock"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "rock",
+        "stone",
+        "stones"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing rock connection list (God as Rock / Stone). Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-rock-Psalms-18-2",
+      "record_type": "edge",
+      "from": "Psalms 18:2",
+      "to": "Rock / Stones",
+      "relationship": "rock_connection",
+      "pattern_id": "rock",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Psalms 18:2"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Psalms 18:2",
+          "token": "rock"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "rock",
+        "stone",
+        "stones"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing rock connection list (God as Rock / Stone). Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-rock-Psalms-18-31",
+      "record_type": "edge",
+      "from": "Psalms 18:31",
+      "to": "Rock / Stones",
+      "relationship": "rock_connection",
+      "pattern_id": "rock",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Psalms 18:31"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Psalms 18:31",
+          "token": "rock"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "rock",
+        "stone",
+        "stones"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing rock connection list (God as Rock / Stone). Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-rock-Psalms-18-46",
+      "record_type": "edge",
+      "from": "Psalms 18:46",
+      "to": "Rock / Stones",
+      "relationship": "rock_connection",
+      "pattern_id": "rock",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Psalms 18:46"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Psalms 18:46",
+          "token": "rock"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "rock",
+        "stone",
+        "stones"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing rock connection list (God as Rock / Stone). Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-rock-Psalms-28-1",
+      "record_type": "edge",
+      "from": "Psalms 28:1",
+      "to": "Rock / Stones",
+      "relationship": "rock_connection",
+      "pattern_id": "rock",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Psalms 28:1"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Psalms 28:1",
+          "token": "rock"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "rock",
+        "stone",
+        "stones"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing rock connection list (God as Rock / Stone). Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-rock-Psalms-31-2",
+      "record_type": "edge",
+      "from": "Psalms 31:2",
+      "to": "Rock / Stones",
+      "relationship": "rock_connection",
+      "pattern_id": "rock",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Psalms 31:2"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Psalms 31:2",
+          "token": "rock"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "rock",
+        "stone",
+        "stones"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing rock connection list (God as Rock / Stone). Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-rock-Psalms-31-3",
+      "record_type": "edge",
+      "from": "Psalms 31:3",
+      "to": "Rock / Stones",
+      "relationship": "rock_connection",
+      "pattern_id": "rock",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Psalms 31:3"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Psalms 31:3",
+          "token": "rock"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "rock",
+        "stone",
+        "stones"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing rock connection list (God as Rock / Stone). Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-rock-Psalms-42-9",
+      "record_type": "edge",
+      "from": "Psalms 42:9",
+      "to": "Rock / Stones",
+      "relationship": "rock_connection",
+      "pattern_id": "rock",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Psalms 42:9"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Psalms 42:9",
+          "token": "rock"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "rock",
+        "stone",
+        "stones"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing rock connection list (God as Rock / Stone). Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-rock-Psalms-61-2",
+      "record_type": "edge",
+      "from": "Psalms 61:2",
+      "to": "Rock / Stones",
+      "relationship": "rock_connection",
+      "pattern_id": "rock",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Psalms 61:2"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Psalms 61:2",
+          "token": "rock"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "rock",
+        "stone",
+        "stones"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing rock connection list (God as Rock / Stone). Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-rock-Psalms-62-2",
+      "record_type": "edge",
+      "from": "Psalms 62:2",
+      "to": "Rock / Stones",
+      "relationship": "rock_connection",
+      "pattern_id": "rock",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Psalms 62:2"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Psalms 62:2",
+          "token": "rock"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "rock",
+        "stone",
+        "stones"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing rock connection list (God as Rock / Stone). Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-rock-Psalms-62-6",
+      "record_type": "edge",
+      "from": "Psalms 62:6",
+      "to": "Rock / Stones",
+      "relationship": "rock_connection",
+      "pattern_id": "rock",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Psalms 62:6"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Psalms 62:6",
+          "token": "rock"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "rock",
+        "stone",
+        "stones"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing rock connection list (God as Rock / Stone). Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-rock-Psalms-62-7",
+      "record_type": "edge",
+      "from": "Psalms 62:7",
+      "to": "Rock / Stones",
+      "relationship": "rock_connection",
+      "pattern_id": "rock",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Psalms 62:7"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Psalms 62:7",
+          "token": "rock"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "rock",
+        "stone",
+        "stones"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing rock connection list (God as Rock / Stone). Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-rock-Psalms-71-3",
+      "record_type": "edge",
+      "from": "Psalms 71:3",
+      "to": "Rock / Stones",
+      "relationship": "rock_connection",
+      "pattern_id": "rock",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Psalms 71:3"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Psalms 71:3",
+          "token": "rock"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "rock",
+        "stone",
+        "stones"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing rock connection list (God as Rock / Stone). Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-rock-Psalms-78-35",
+      "record_type": "edge",
+      "from": "Psalms 78:35",
+      "to": "Rock / Stones",
+      "relationship": "rock_connection",
+      "pattern_id": "rock",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Psalms 78:35"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Psalms 78:35",
+          "token": "rock"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "rock",
+        "stone",
+        "stones"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing rock connection list (God as Rock / Stone). Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-rock-Psalms-89-26",
+      "record_type": "edge",
+      "from": "Psalms 89:26",
+      "to": "Rock / Stones",
+      "relationship": "rock_connection",
+      "pattern_id": "rock",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Psalms 89:26"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Psalms 89:26",
+          "token": "rock"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "rock",
+        "stone",
+        "stones"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing rock connection list (God as Rock / Stone). Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-rock-Psalms-92-15",
+      "record_type": "edge",
+      "from": "Psalms 92:15",
+      "to": "Rock / Stones",
+      "relationship": "rock_connection",
+      "pattern_id": "rock",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Psalms 92:15"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Psalms 92:15",
+          "token": "rock"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "rock",
+        "stone",
+        "stones"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing rock connection list (God as Rock / Stone). Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-rock-Psalms-94-22",
+      "record_type": "edge",
+      "from": "Psalms 94:22",
+      "to": "Rock / Stones",
+      "relationship": "rock_connection",
+      "pattern_id": "rock",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Psalms 94:22"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Psalms 94:22",
+          "token": "rock"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "rock",
+        "stone",
+        "stones"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing rock connection list (God as Rock / Stone). Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-rock-Psalms-95-1",
+      "record_type": "edge",
+      "from": "Psalms 95:1",
+      "to": "Rock / Stones",
+      "relationship": "rock_connection",
+      "pattern_id": "rock",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Psalms 95:1"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Psalms 95:1",
+          "token": "rock"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "rock",
+        "stone",
+        "stones"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing rock connection list (God as Rock / Stone). Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-rock-Isaiah-17-10",
+      "record_type": "edge",
+      "from": "Isaiah 17:10",
+      "to": "Rock / Stones",
+      "relationship": "rock_connection",
+      "pattern_id": "rock",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Isaiah 17:10"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Isaiah 17:10",
+          "token": "rock"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "rock",
+        "stone",
+        "stones"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing rock connection list (God as Rock / Stone). Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-rock-Isaiah-51-1",
+      "record_type": "edge",
+      "from": "Isaiah 51:1",
+      "to": "Rock / Stones",
+      "relationship": "rock_connection",
+      "pattern_id": "rock",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Isaiah 51:1"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Isaiah 51:1",
+          "token": "rock"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "rock",
+        "stone",
+        "stones"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing rock connection list (God as Rock / Stone). Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-rock-Matthew-21-42",
+      "record_type": "edge",
+      "from": "Matthew 21:42",
+      "to": "Rock / Stones",
+      "relationship": "rock_connection",
+      "pattern_id": "rock",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Matthew 21:42"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Matthew 21:42",
+          "token": "stone"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "rock",
+        "stone",
+        "stones"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing rock connection list (Christ as Rock / Stone). Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-rock-Acts-4-11",
+      "record_type": "edge",
+      "from": "Acts 4:11",
+      "to": "Rock / Stones",
+      "relationship": "rock_connection",
+      "pattern_id": "rock",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Acts 4:11"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Acts 4:11",
+          "token": "stone"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "rock",
+        "stone",
+        "stones"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing rock connection list (Christ as Rock / Stone). Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-rock-Romans-9-33",
+      "record_type": "edge",
+      "from": "Romans 9:33",
+      "to": "Rock / Stones",
+      "relationship": "rock_connection",
+      "pattern_id": "rock",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Romans 9:33"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Romans 9:33",
+          "token": "rock"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "rock",
+        "stone",
+        "stones"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing rock connection list (Christ as Rock / Stone). Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-rock-1-Corinthians-10-4",
+      "record_type": "edge",
+      "from": "1 Corinthians 10:4",
+      "to": "Rock / Stones",
+      "relationship": "rock_connection",
+      "pattern_id": "rock",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "1 Corinthians 10:4"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "1 Corinthians 10:4",
+          "token": "Rock"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "rock",
+        "stone",
+        "stones"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing rock connection list (Christ as Rock / Stone). Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-rock-Ephesians-2-20",
+      "record_type": "edge",
+      "from": "Ephesians 2:20",
+      "to": "Rock / Stones",
+      "relationship": "rock_connection",
+      "pattern_id": "rock",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "Ephesians 2:20"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Ephesians 2:20",
+          "token": "stone"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "rock",
+        "stone",
+        "stones"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing rock connection list (Christ as Rock / Stone). Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-rock-1-Peter-2-4",
+      "record_type": "edge",
+      "from": "1 Peter 2:4",
+      "to": "Rock / Stones",
+      "relationship": "rock_connection",
+      "pattern_id": "rock",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "1 Peter 2:4"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "1 Peter 2:4",
+          "token": "stone"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "rock",
+        "stone",
+        "stones"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing rock connection list (Christ as Rock / Stone). Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-rock-1-Peter-2-5",
+      "record_type": "edge",
+      "from": "1 Peter 2:5",
+      "to": "Rock / Stones",
+      "relationship": "rock_connection",
+      "pattern_id": "rock",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "1 Peter 2:5"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "1 Peter 2:5",
+          "token": "lively"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "rock",
+        "stone",
+        "stones"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing rock connection list (Christ as Rock / Stone). Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-rock-1-Peter-2-6",
+      "record_type": "edge",
+      "from": "1 Peter 2:6",
+      "to": "Rock / Stones",
+      "relationship": "rock_connection",
+      "pattern_id": "rock",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "1 Peter 2:6"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "1 Peter 2:6",
+          "token": "stone"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "rock",
+        "stone",
+        "stones"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing rock connection list (Christ as Rock / Stone). Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-rock-1-Peter-2-7",
+      "record_type": "edge",
+      "from": "1 Peter 2:7",
+      "to": "Rock / Stones",
+      "relationship": "rock_connection",
+      "pattern_id": "rock",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "1 Peter 2:7"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "1 Peter 2:7",
+          "token": "stone"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "rock",
+        "stone",
+        "stones"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing rock connection list (Christ as Rock / Stone). Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "edge-rock-1-Peter-2-8",
+      "record_type": "edge",
+      "from": "1 Peter 2:8",
+      "to": "Rock / Stones",
+      "relationship": "rock_connection",
+      "pattern_id": "rock",
+      "evidence_class": "TYPOLOGY",
+      "source_passages": [
+        "1 Peter 2:8"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "1 Peter 2:8",
+          "token": "stone"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "rock",
+        "stone",
+        "stones"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_edge",
+          "date": "2026-12-11",
+          "note": "Migrated from the project’s existing rock connection list (Christ as Rock / Stone). Awaiting Sara."
+        }
+      ],
+      "version": 1
+    }
+  ]
+}

@@ -11,6 +11,7 @@ Scripture Ripples is an interactive map of the Bible (KJV). Each motif is a ston
 - **Explained by:** Death, Infant Death, and Stoning are linked to the motifs that explain them (sin and the Law, blood and sacrifice, Passover, the Rock). Whatever stays unexplained is listed honestly.
 - **Reading companion, Stonings:** a ledger of the debt, the bigger debt, who pays, and the payment, then every stoning passage with its law details, lawful use or misuse, the Rock and refuge, and where it points to Jesus.
 - **Economy of God:** a 48-term symbolic lexicon.
+- **Deep Study:** search a word, or two topics such as bread + blood. The page shows King James verses from the bundled text, connections already recorded in this project, and any curated study. A deviation count shows where the Stonings notes already set a passage aside. Nothing on the page calls a paid service. Layout inspired by Drew Black's Scripture Synthesis Engine.
 
 ## Next phase
 Each Bible story will become a "throw" dropped onto the motif rocks it touches. Ring size will be the blast radius. The first turn is Samson at Gaza (about 3000 on the roof, Judges 16:27; he slew more at his death than in his life, Judges 16:30) against David sparing Saul (1 Samuel 24 and 26; 0 deaths at the sparing).

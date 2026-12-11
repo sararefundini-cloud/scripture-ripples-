@@ -1,0 +1,446 @@
+{
+  "schema_version": 1,
+  "status": "Proposed - awaiting Sara",
+  "entries": [
+    {
+      "id": "Jesus",
+      "label": "Jesus",
+      "kind": "center"
+    },
+    {
+      "id": "bread_of_life",
+      "label": "I am the bread of life",
+      "kind": "saying"
+    },
+    {
+      "id": "light_of_the_world",
+      "label": "I am the light of the world",
+      "kind": "saying"
+    },
+    {
+      "id": "the_door",
+      "label": "I am the door",
+      "kind": "saying"
+    },
+    {
+      "id": "the_good_shepherd",
+      "label": "I am the good shepherd",
+      "kind": "saying"
+    },
+    {
+      "id": "resurrection_and_life",
+      "label": "I am the resurrection, and the life",
+      "kind": "saying"
+    },
+    {
+      "id": "way_truth_life",
+      "label": "I am the way, the truth, and the life",
+      "kind": "saying"
+    },
+    {
+      "id": "the_true_vine",
+      "label": "I am the true vine",
+      "kind": "saying"
+    },
+    {
+      "id": "before_abraham",
+      "label": "Before Abraham was, I am",
+      "kind": "saying"
+    },
+    {
+      "id": "Bread",
+      "label": "Bread",
+      "kind": "motif"
+    },
+    {
+      "id": "Light",
+      "label": "Light",
+      "kind": "motif"
+    },
+    {
+      "id": "Sheep",
+      "label": "Sheep",
+      "kind": "motif"
+    },
+    {
+      "id": "Death in General",
+      "label": "Death in General",
+      "kind": "motif"
+    },
+    {
+      "id": "Wine, Grapes & Vineyard",
+      "label": "Wine, Grapes & Vineyard",
+      "kind": "motif"
+    },
+    {
+      "id": "Tree",
+      "label": "Tree",
+      "kind": "motif"
+    },
+    {
+      "id": "Way & Path",
+      "label": "Way & Path",
+      "kind": "motif"
+    },
+    {
+      "id": "Rock / Stones",
+      "label": "Rock / Stones",
+      "kind": "stone"
+    },
+    {
+      "id": "God",
+      "label": "God as Rock and I Am",
+      "kind": "god"
+    },
+    {
+      "id": "Infant Death",
+      "label": "Infant Death",
+      "kind": "motif"
+    },
+    {
+      "id": "Death as a Consequence",
+      "label": "Death as a Consequence",
+      "kind": "motif"
+    },
+    {
+      "id": "Blood",
+      "label": "Blood",
+      "kind": "motif"
+    },
+    {
+      "id": "Bread::manna_heaven",
+      "label": "Manna",
+      "kind": "subgroup"
+    },
+    {
+      "id": "Bread::unleavened_passover",
+      "label": "Unleavened / Passover",
+      "kind": "subgroup"
+    },
+    {
+      "id": "Bread::leaven_corruption",
+      "label": "Leaven (warning)",
+      "kind": "subgroup"
+    },
+    {
+      "id": "Bread::shewbread",
+      "label": "Shewbread",
+      "kind": "subgroup"
+    },
+    {
+      "id": "Bread::christ_bread",
+      "label": "Christ as Bread",
+      "kind": "subgroup"
+    },
+    {
+      "id": "Bread::temptation_stone",
+      "label": "Bread & stone",
+      "kind": "subgroup"
+    },
+    {
+      "id": "Death in General::resurrection",
+      "label": "Resurrection",
+      "kind": "subgroup"
+    },
+    {
+      "id": "Rock / Stones::god_rock",
+      "label": "God as Rock",
+      "kind": "subgroup"
+    },
+    {
+      "id": "Rock / Stones::christ_rock",
+      "label": "Christ as Rock",
+      "kind": "subgroup"
+    },
+    {
+      "id": "Rock / Stones::water_from_rock",
+      "label": "Water from the rock",
+      "kind": "subgroup"
+    },
+    {
+      "id": "Rock / Stones::this_rock_peter",
+      "label": "This rock (Peter)",
+      "kind": "subgroup"
+    },
+    {
+      "id": "Rock / Stones::foundation",
+      "label": "Cornerstone",
+      "kind": "subgroup"
+    },
+    {
+      "id": "Rock / Stones::stoning",
+      "label": "Stoning",
+      "kind": "subgroup"
+    },
+    {
+      "id": "Rock / Stones::tables_of_stone",
+      "label": "Law in stone",
+      "kind": "subgroup"
+    },
+    {
+      "id": "Way & Path::christ_the_way",
+      "label": "Christ as the Way",
+      "kind": "subgroup"
+    },
+    {
+      "id": "Wine, Grapes & Vineyard::i_am_the_vine",
+      "label": "I am the vine",
+      "kind": "subgroup"
+    },
+    {
+      "id": "economy::Egypt",
+      "label": "Egypt",
+      "kind": "motif"
+    },
+    {
+      "id": "economy::gold",
+      "label": "gold",
+      "kind": "motif"
+    },
+    {
+      "id": "economy::altar",
+      "label": "altar",
+      "kind": "motif"
+    },
+    {
+      "id": "economy::tabernacle",
+      "label": "tabernacle",
+      "kind": "motif"
+    },
+    {
+      "id": "economy::wilderness",
+      "label": "wilderness",
+      "kind": "motif"
+    },
+    {
+      "id": "economy::silver",
+      "label": "silver",
+      "kind": "motif"
+    },
+    {
+      "id": "economy::light",
+      "label": "light",
+      "kind": "motif"
+    },
+    {
+      "id": "economy::ark",
+      "label": "ark",
+      "kind": "motif"
+    },
+    {
+      "id": "economy::temple",
+      "label": "temple",
+      "kind": "motif"
+    },
+    {
+      "id": "economy::Jordan River",
+      "label": "Jordan River",
+      "kind": "motif"
+    },
+    {
+      "id": "economy::Canaan / good land",
+      "label": "Canaan / good land",
+      "kind": "motif"
+    },
+    {
+      "id": "economy::wood",
+      "label": "wood",
+      "kind": "motif"
+    },
+    {
+      "id": "economy::rock",
+      "label": "rock",
+      "kind": "motif"
+    },
+    {
+      "id": "economy::pillar",
+      "label": "pillar",
+      "kind": "motif"
+    },
+    {
+      "id": "economy::treasure",
+      "label": "treasure",
+      "kind": "motif"
+    },
+    {
+      "id": "economy::house of God",
+      "label": "house of God",
+      "kind": "motif"
+    },
+    {
+      "id": "economy::foundation",
+      "label": "foundation",
+      "kind": "motif"
+    },
+    {
+      "id": "economy::cherubim",
+      "label": "cherubim",
+      "kind": "motif"
+    },
+    {
+      "id": "economy::white",
+      "label": "white",
+      "kind": "motif"
+    },
+    {
+      "id": "economy::holy place",
+      "label": "holy place",
+      "kind": "motif"
+    },
+    {
+      "id": "economy::well",
+      "label": "well",
+      "kind": "motif"
+    },
+    {
+      "id": "economy::red",
+      "label": "red",
+      "kind": "motif"
+    },
+    {
+      "id": "economy::scarlet",
+      "label": "scarlet",
+      "kind": "motif"
+    },
+    {
+      "id": "economy::blue",
+      "label": "blue",
+      "kind": "motif"
+    },
+    {
+      "id": "economy::purple",
+      "label": "purple",
+      "kind": "motif"
+    },
+    {
+      "id": "economy::covering",
+      "label": "covering",
+      "kind": "motif"
+    },
+    {
+      "id": "economy::lampstand",
+      "label": "lampstand",
+      "kind": "motif"
+    },
+    {
+      "id": "economy::boards",
+      "label": "boards",
+      "kind": "motif"
+    },
+    {
+      "id": "economy::building",
+      "label": "building",
+      "kind": "motif"
+    },
+    {
+      "id": "economy::fine linen",
+      "label": "fine linen",
+      "kind": "motif"
+    },
+    {
+      "id": "economy::Red Sea",
+      "label": "Red Sea",
+      "kind": "motif"
+    },
+    {
+      "id": "economy::dwelling place",
+      "label": "dwelling place",
+      "kind": "motif"
+    },
+    {
+      "id": "economy::showbread / bread of life",
+      "label": "showbread / bread of life",
+      "kind": "motif"
+    },
+    {
+      "id": "economy::laver",
+      "label": "laver",
+      "kind": "motif"
+    },
+    {
+      "id": "economy::manna",
+      "label": "manna",
+      "kind": "motif"
+    },
+    {
+      "id": "economy::badgers' skins",
+      "label": "badgers' skins",
+      "kind": "motif"
+    },
+    {
+      "id": "economy::tree of life",
+      "label": "tree of life",
+      "kind": "motif"
+    },
+    {
+      "id": "economy::goats' hair",
+      "label": "goats' hair",
+      "kind": "motif"
+    },
+    {
+      "id": "economy::incense altar",
+      "label": "incense altar",
+      "kind": "motif"
+    },
+    {
+      "id": "economy::earthen vessel",
+      "label": "earthen vessel",
+      "kind": "motif"
+    },
+    {
+      "id": "economy::living water",
+      "label": "living water",
+      "kind": "motif"
+    },
+    {
+      "id": "economy::veil",
+      "label": "veil",
+      "kind": "motif"
+    },
+    {
+      "id": "economy::budded rod",
+      "label": "budded rod",
+      "kind": "motif"
+    },
+    {
+      "id": "economy::outer court",
+      "label": "outer court",
+      "kind": "motif"
+    },
+    {
+      "id": "economy::rams' skins",
+      "label": "rams' skins",
+      "kind": "motif"
+    },
+    {
+      "id": "economy::Holiest of all",
+      "label": "Holiest of all",
+      "kind": "motif"
+    },
+    {
+      "id": "economy::tree of knowledge",
+      "label": "tree of knowledge",
+      "kind": "motif"
+    },
+    {
+      "id": "economy::brass serpent",
+      "label": "brass serpent",
+      "kind": "motif"
+    },
+    {
+      "id": "lot",
+      "label": "Lot",
+      "kind": "person"
+    },
+    {
+      "id": "moab",
+      "label": "Moab",
+      "kind": "person"
+    },
+    {
+      "id": "ruth",
+      "label": "Ruth",
+      "kind": "person"
+    }
+  ]
+}

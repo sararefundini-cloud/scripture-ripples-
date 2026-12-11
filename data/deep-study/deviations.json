@@ -1,0 +1,348 @@
+{
+  "schema_version": 1,
+  "deviations": [
+    {
+      "id": "deviation-naboth_1kgs21",
+      "record_type": "deviation",
+      "title": "Naboth the Jezreelite (1 Kings 21)",
+      "category": "Recorded events",
+      "deviates_from": "stoning_judicial_sentence",
+      "reason": "the Law was misused",
+      "observation": "The same chapter says Jezebel wrote letters in Ahab’s name to have two men, sons of Belial, bear witness, saying, Thou didst blaspheme God and the king, and then to stone him. The men of Belial witnessed against Naboth, and they stoned him with stones, that he died. The narrative itself presents the witnesses and the charge as arranged, not as a finding reached by diligent inquisition.",
+      "evidence_class": "INFERENCE",
+      "source_passages": [
+        "1 Kings 21:8",
+        "1 Kings 21:9",
+        "1 Kings 21:10",
+        "1 Kings 21:13",
+        "1 Kings 21:14"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "1 Kings 21:8",
+          "token": "wrote"
+        },
+        {
+          "ref": "1 Kings 21:9",
+          "token": "wrote"
+        },
+        {
+          "ref": "1 Kings 21:10",
+          "token": "sons"
+        },
+        {
+          "ref": "1 Kings 21:13",
+          "token": "Belial"
+        },
+        {
+          "ref": "1 Kings 21:14",
+          "token": "sent"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "stoning"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_deviation",
+          "date": "2026-12-11",
+          "note": "Taken from the Stonings companion card \"Naboth the Jezreelite (1 Kings 21)\". The companion already gives the verdict \"the Law was misused\". No new reason was written. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "deviation-ox_ex21",
+      "record_type": "deviation",
+      "title": "The ox that gores (Exodus 21) — not the stoning of a person",
+      "category": "Other uses and counter-cases",
+      "deviates_from": "stoning_judicial_sentence",
+      "reason": "not a judicial stoning of a person",
+      "observation": "These verses belong to the 54 stoning verses because they use the verb stoned, but the one stoned is the ox. They are kept here as a counter-case, so a count of ‘stonings’ is not inflated by an animal statute.",
+      "evidence_class": "TEXT",
+      "source_passages": [
+        "Exodus 21:28",
+        "Exodus 21:29",
+        "Exodus 21:32"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Exodus 21:28",
+          "token": "stoned"
+        },
+        {
+          "ref": "Exodus 21:29",
+          "token": "kept"
+        },
+        {
+          "ref": "Exodus 21:32",
+          "token": "stoned"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "stoning"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_deviation",
+          "date": "2026-12-11",
+          "note": "Taken from the Stonings companion card \"The ox that gores (Exodus 21) — not the stoning of a person\". The companion already gives the verdict \"not a judicial stoning of a person\". No new reason was written. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "deviation-slings_2chr26",
+      "record_type": "deviation",
+      "title": "Uzziah’s slings (2 Chronicles 26:14) — not a stoning of a person",
+      "category": "Other uses and counter-cases",
+      "deviates_from": "stoning_judicial_sentence",
+      "reason": "not a judicial stoning of a person",
+      "observation": "This verse is in the 54 because of the language of casting stones. The existing Stones work already notes that it is not the stoning of a person. It is included so the companion stays honest about the word-list.",
+      "evidence_class": "TEXT",
+      "source_passages": [
+        "2 Chronicles 26:14"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "2 Chronicles 26:14",
+          "token": "cast"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "stoning"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_deviation",
+          "date": "2026-12-11",
+          "note": "Taken from the Stonings companion card \"Uzziah’s slings (2 Chronicles 26:14) — not a stoning of a person\". The companion already gives the verdict \"not a judicial stoning of a person\". No new reason was written. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "deviation-lamentations_3_53",
+      "record_type": "deviation",
+      "title": "‘Cast a stone upon me’ (Lamentations 3:53)",
+      "category": "Other uses and counter-cases",
+      "deviates_from": "stoning_judicial_sentence",
+      "reason": "not a judicial stoning in the wording of the verse",
+      "observation": "They have cut off my life in the dungeon, and cast a stone upon me. The Stones work treats this as covering a pit or dungeon, not as the formal language of a stoning execution. It remains in the 54 because of the words, and it is labeled honestly here.",
+      "evidence_class": "TEXT",
+      "source_passages": [
+        "Lamentations 3:53"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Lamentations 3:53",
+          "token": "life"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "stoning"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_deviation",
+          "date": "2026-12-11",
+          "note": "Taken from the Stonings companion card \"‘Cast a stone upon me’ (Lamentations 3:53)\". The companion already gives the verdict \"not a judicial stoning in the wording of the verse\". No new reason was written. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "deviation-shimei_2sam16",
+      "record_type": "deviation",
+      "title": "Shimei casting stones at David (2 Samuel 16)",
+      "category": "Other uses and counter-cases",
+      "deviates_from": "stoning_judicial_sentence",
+      "reason": "not a judicial stoning",
+      "observation": "Shimei cast stones at David and at all the servants of king David, and went along the hill’s side, cursing and throwing stones. The text says he cast stones and threw stones; it does not say David was stoned in the judicial sense, and David survives the scene.",
+      "evidence_class": "TEXT",
+      "source_passages": [
+        "2 Samuel 16:6",
+        "2 Samuel 16:13"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "2 Samuel 16:6",
+          "token": "cast"
+        },
+        {
+          "ref": "2 Samuel 16:13",
+          "token": "David"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "stoning"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_deviation",
+          "date": "2026-12-11",
+          "note": "Taken from the Stonings companion card \"Shimei casting stones at David (2 Samuel 16)\". The companion already gives the verdict \"not a judicial stoning\". No new reason was written. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "deviation-parable_vineyard",
+      "record_type": "deviation",
+      "title": "The parable of the husbandmen (Matthew 21:35; Mark 12:4)",
+      "category": "Other uses and counter-cases",
+      "deviates_from": "stoning_judicial_sentence",
+      "reason": "parable",
+      "observation": "Matthew says the husbandmen beat one servant, killed another, and stoned another, and later caught the son and slew him. Mark says they cast stones at another servant, wounded him, and sent him away. The wording of the two tellings is not identical; both are kept. The parable then has the lord of the vineyard coming, and Jesus cites, The stone which the builders rejected is become the head of the corner (Matthew 21:42).",
+      "evidence_class": "TEXT",
+      "source_passages": [
+        "Matthew 21:35",
+        "Mark 12:4",
+        "Matthew 21:39"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Matthew 21:35",
+          "token": "husbandmen"
+        },
+        {
+          "ref": "Mark 12:4",
+          "token": "sent"
+        },
+        {
+          "ref": "Matthew 21:39",
+          "token": "caught"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "stoning"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_deviation",
+          "date": "2026-12-11",
+          "note": "Taken from the Stonings companion card \"The parable of the husbandmen (Matthew 21:35; Mark 12:4)\". The companion already gives the verdict \"parable\". No new reason was written. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "deviation-lament_jerusalem",
+      "record_type": "deviation",
+      "title": "Jerusalem, that stonest them which are sent (Matthew 23:37; Luke 13:34)",
+      "category": "Other uses and counter-cases",
+      "deviates_from": "stoning_judicial_sentence",
+      "reason": "summary lament",
+      "observation": "O Jerusalem, Jerusalem, thou that killest the prophets, and stonest them which are sent unto thee. The verses do not name a further victim beyond that history. Zechariah son of Jehoiada is one earlier named case of a prophet stoned in the house of the Lord.",
+      "evidence_class": "TEXT",
+      "source_passages": [
+        "Matthew 23:37",
+        "Luke 13:34"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Matthew 23:37",
+          "token": "Jerusalem"
+        },
+        {
+          "ref": "Luke 13:34",
+          "token": "Jerusalem"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "stoning"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_deviation",
+          "date": "2026-12-11",
+          "note": "Taken from the Stonings companion card \"Jerusalem, that stonest them which are sent (Matthew 23:37; Luke 13:34)\". The companion already gives the verdict \"summary lament\". No new reason was written. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "deviation-heb11_37",
+      "record_type": "deviation",
+      "title": "‘They were stoned’ (Hebrews 11:37)",
+      "category": "Other uses and counter-cases",
+      "deviates_from": "stoning_judicial_sentence",
+      "reason": "summary",
+      "observation": "They were stoned, they were sawn asunder, were tempted, were slain with the sword. The verse does not name who was stoned. It stands as a general witness that stoning happened to people the same chapter calls faithful.",
+      "evidence_class": "TEXT",
+      "source_passages": [
+        "Hebrews 11:37"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Hebrews 11:37",
+          "token": "stoned"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "stoning"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_deviation",
+          "date": "2026-12-11",
+          "note": "Taken from the Stonings companion card \"‘They were stoned’ (Hebrews 11:37)\". The companion already gives the verdict \"summary\". No new reason was written. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    },
+    {
+      "id": "deviation-ezek16_23",
+      "record_type": "deviation",
+      "title": "The prophetic image in Ezekiel 16:40 and 23:47",
+      "category": "Other uses and counter-cases",
+      "deviates_from": "stoning_judicial_sentence",
+      "reason": "prophetic image, not a named historical execution in these verses",
+      "observation": "They shall bring up a company against thee, and they shall stone thee with stones. And the company shall stone them with stones, and dispatch them with their swords. The Stones work already treats this as prophetic allegory, not as a recorded historical stoning of a named person. It is included so those verses in the 54 are not silently dropped or quietly treated as court minutes.",
+      "evidence_class": "TEXT",
+      "source_passages": [
+        "Ezekiel 16:40",
+        "Ezekiel 23:47"
+      ],
+      "verbatim_support": [
+        {
+          "ref": "Ezekiel 16:40",
+          "token": "bring"
+        },
+        {
+          "ref": "Ezekiel 23:47",
+          "token": "company"
+        }
+      ],
+      "review_status": "unreviewed",
+      "topics": [
+        "stoning"
+      ],
+      "changelog": [
+        {
+          "version": 1,
+          "op": "propose_deviation",
+          "date": "2026-12-11",
+          "note": "Taken from the Stonings companion card \"The prophetic image in Ezekiel 16:40 and 23:47\". The companion already gives the verdict \"prophetic image, not a named historical execution in these verses\". No new reason was written. Awaiting Sara."
+        }
+      ],
+      "version": 1
+    }
+  ]
+}

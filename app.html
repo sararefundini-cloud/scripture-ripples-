@@ -249,6 +249,12 @@
     font: 600 .875rem/1.15 system-ui, sans-serif;
   }
   body > header .header-actions button:hover { background: #254951; }
+  body > header .header-actions a {
+    display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px;
+    border-radius: 7px; color: #eef6f2; text-decoration: none;
+    font: 600 .875rem/1.15 system-ui, sans-serif;
+  }
+  body > header .header-actions a:hover { background: #254951; }
   body > header #header-more { display: none; }
   body > header #mode-graph {
     border: 1px solid #78a99f; border-radius: 7px; background: #d8eee7; color: #163838;
@@ -1461,6 +1467,7 @@ header .verse-tools button::after, #menu-why-built::after, #menu-close::after, .
       <button type="button" id="start-open-home">Guided Tour</button>
       <button type="button" id="header-more" aria-expanded="false" aria-controls="header-secondary">More</button>
       <div class="header-secondary" id="header-secondary">
+        <a href="deep-study.html">Deep Study</a>
         <button type="button" id="open-year-plan">Bible in a Year</button>
         <button type="button" id="open-my-stones">Build Your Pond</button>
         <button type="button" id="sr-align-launch">Narrative Alignment</button>
@@ -1524,6 +1531,11 @@ header .verse-tools button::after, #menu-why-built::after, #menu-close::after, .
           <strong>Pattern discovery</strong>
           <span class="sr-mode-desc">Practice foils, chiasmus, literary sandwiches, and recurring motifs.</span>
         </button>
+        <a class="sr-mode-card" href="deep-study.html">
+          <span class="sr-mode-kicker">Offline study</span>
+          <strong>Deep Study</strong>
+          <span class="sr-mode-desc">Search a word or two topics. Read the King James verses, the connections already recorded, and any curated study. A count shows where a pattern already breaks.</span>
+        </a>
       </div>
     </section>
 
