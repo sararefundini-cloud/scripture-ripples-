@@ -117,3 +117,13 @@ details.record summary::-webkit-details-marker { color: var(--rubric); }
 .foot { padding: 8px 0 28px; color: var(--soft); font-size: .95rem; }
 .foot a { margin-right: 10px; }
 .more { margin: 4px 0 14px; }
+
+.status {
+  display: inline-block; margin-left: 8px; padding: 2px 7px;
+  border: 1px solid var(--rule); background: var(--leaf); color: var(--ink);
+  font: 700 .78rem/1.4 ui-sans-serif, system-ui, sans-serif; letter-spacing: .03em;
+  white-space: nowrap;
+}
+.status-proposed { border-style: dashed; }
+.status-rejected { text-decoration: line-through; }
+#where-they-meet { border-top-color: var(--rubric); }

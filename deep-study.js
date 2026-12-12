@@ -5,6 +5,7 @@
   const PAGE_SIZE = 8;
   const data = {};
   let rows = null;
+  let kjvPromise = null;
   let byId = null;
   let searchToken = 0;
 
@@ -40,6 +41,15 @@
 
   function loadKjv() {
     if (rows) return Promise.resolve(rows);
+    if (kjvPromise) return kjvPromise;
+    kjvPromise = decodeKjv().catch(function (error) {
+      kjvPromise = null;
+      throw error;
+    });
+    return kjvPromise;
+  }
+
+  function decodeKjv() {
     return new Promise(function (resolve, reject) {
       const script = document.createElement("script");
       script.src = "data/kjv.js";
@@ -94,9 +104,84 @@
   }
 
   function termsOf(query) {
+    const seen = new Set();
     return query.toLowerCase().split("+").map(function (part) {
       return part.replace(/[^\p{L}\p{N}\s]+/gu, " ").replace(/\s+/g, " ").trim();
-    }).filter(Boolean);
+    }).filter(function (term) {
+      if (!term || seen.has(term)) return false;
+      seen.add(term);
+      return true;
+    });
+  }
+
+  function isPlusQuery(query) {
+    return query.indexOf("+") !== -1 && termsOf(query).length >= 2;
+  }
+
+  /* Verses that contain every term, counted once by reference. */
+  function sharedVerses(hits) {
+    if (!hits.length) return [];
+    return hits[0].filter(function (row) {
+      return hits.every(function (list) {
+        return list.some(function (other) { return other.ref === row.ref; });
+      });
+    }).filter(function (row, index, list) {
+      return list.findIndex(function (other) { return other.ref === row.ref; }) === index;
+    });
+  }
+
+  /* Every verse shown for the query, counted once by reference. */
+  function uniqueVerseCount(gathered, groups) {
+    const refs = new Set();
+    gathered.forEach(function (id) {
+      const row = byId.get(id);
+      refs.add(row ? row.ref : id);
+    });
+    groups.forEach(function (group) {
+      group.rows.forEach(function (row) { refs.add(row.ref); });
+    });
+    return refs.size;
+  }
+
+  function recordVerses(term) {
+    const refs = new Set();
+    data.records.records.forEach(function (record) {
+      if (!(record.topics || []).includes(term)) return;
+      (record.parts || []).forEach(function (part) {
+        (part.verse_ids || []).forEach(function (id) {
+          const row = byId.get(id);
+          refs.add(row ? row.ref : id);
+        });
+      });
+    });
+    return refs;
+  }
+
+  /* Recorded connections that join records tagged with every term:
+     an edge whose topics name every term, or an edge that touches a
+     verse of a record tagged with each term. */
+  function connectionsBetween(terms) {
+    const sets = terms.map(recordVerses);
+    return data.edges.edges.filter(function (edge) {
+      if (edge.review_status === "rejected") return false;
+      const topics = edge.topics || [];
+      if (terms.every(function (term) { return topics.includes(term); })) return true;
+      const ends = new Set([edge.from, edge.to].concat(edge.source_passages || []));
+      return sets.every(function (refs) {
+        return Array.from(refs).some(function (ref) { return ends.has(ref); });
+      });
+    });
+  }
+
+  function reviewMark(status) {
+    const marks = {
+      reviewed: ["✓", "Reviewed", "status-reviewed"],
+      rejected: ["×", "Rejected", "status-rejected"]
+    };
+    const mark = marks[status] || ["◌", "Proposed", "status-proposed"];
+    const node = el("span", "status " + mark[2]);
+    node.append(el("span", "status-symbol", mark[0] + " "), document.createTextNode(mark[1]));
+    return node;
   }
 
   function verseNode(row) {
@@ -199,7 +284,8 @@
     const meta = el("p", "meta");
     meta.append(
       chip(edge.evidence_class, edge.evidence_class === "TEXT" ? "Text" : edge.evidence_class === "INFERENCE" ? "Inference" : "Typology"),
-      document.createTextNode((RELATION[edge.relationship] || edge.relationship) + " · " + (REVIEW[edge.review_status] || edge.review_status))
+      document.createTextNode((RELATION[edge.relationship] || edge.relationship) + " · "),
+      reviewMark(edge.review_status)
     );
     card.append(meta);
     if (!(fromRow && toRow)) {
@@ -324,6 +410,8 @@
     const prose = studies.some(function (study) {
       return study.intro || study.inference || study.plain_note || (study.checklist || []).length;
     });
+    const plus = isPlusQuery(query);
+    const studyBody = el("div", "study-body");
 
     host.replaceChildren();
     const head = el("section", "panel");
@@ -331,10 +419,8 @@
     const title = studies.length === 1 ? studies[0].title : "“" + query + "”";
     head.append(el("h2", "", title));
     const counts = el("div", "counts");
-    const gatheredCount = Array.from(gathered).length;
-    const wordCount = groups.reduce(function (sum, group) { return sum + group.rows.length; }, 0);
     [
-      ["Verses", gatheredCount + wordCount],
+      ["Verses", uniqueVerseCount(gathered, groups)],
       ["Connections", edges.length],
       ["Records", records.length],
       ["Deviations", deviations.length]
@@ -348,12 +434,12 @@
         : "No curated study is stored for this topic yet. No recorded connection matched it. The verses are the King James matches only."));
     }
     studies.forEach(function (study) {
-      if (study.intro) head.append(el("p", "", study.intro));
-      if (study.plain_note) head.append(el("p", "note", study.plain_note));
+      if (study.intro) studyBody.append(el("p", "", study.intro));
+      if (study.plain_note) studyBody.append(el("p", "note", study.plain_note));
       if (study.inference) {
         const inf = el("p");
         inf.append(chip("INFERENCE", "Inference"), document.createTextNode(study.inference));
-        head.append(inf);
+        studyBody.append(inf);
       }
       (study.checklist || []).forEach(function (row, index) {
         const block = el("div", "check");
@@ -367,10 +453,29 @@
           sara.append(chip("INFERENCE", "Inference"), document.createTextNode((row.sara_label ? row.sara_label + " " : "") + row.sara_reading));
           block.append(sara);
         }
-        head.append(block);
+        studyBody.append(block);
       });
     });
+    if (!plus) head.append.apply(head, Array.from(studyBody.childNodes));
     host.append(head);
+
+    if (plus) {
+      const meet = el("section", "panel");
+      meet.id = "where-they-meet";
+      const shared = sharedVerses(terms.map(wordHits));
+      meet.append(el("h2", "", "Where they meet"));
+      const names = terms.map(function (term) { return "“" + term + "”"; });
+      const joined = names.slice(0, -1).join(", ") + " and " + names[names.length - 1];
+      if (shared.length) {
+        meet.append(el("p", "group-label", (shared.length === 1 ? "1 verse contains " : shared.length + " verses contain ") + (terms.length === 2 ? "both " : "all of ") + joined));
+        const box = el("div");
+        paged(box, shared, verseNode, "verses");
+        meet.append(box);
+      } else {
+        meet.append(el("p", "empty", terms.length === 2 ? "No verse contains both words." : "No verse contains all of these words."));
+      }
+      host.append(meet);
+    }
 
     const versePanel = el("section", "panel");
     versePanel.id = "verses";
@@ -398,8 +503,28 @@
 
     const linkPanel = el("section", "panel");
     linkPanel.id = "cross-links";
-    linkPanel.append(el("h2", "", "Structural cross-links"));
-    if (!edges.length) {
+    const between = plus ? connectionsBetween(terms) : [];
+    linkPanel.append(el("h2", "", "Recorded connections"));
+    if (edges.length || between.length) linkPanel.append(el("p", "note", "Proposed connections have not been reviewed yet."));
+    if (plus) {
+      const names = terms.map(function (term) { return "“" + term + "”"; });
+      const joined = names.slice(0, -1).join(", ") + " and " + names[names.length - 1];
+      linkPanel.append(el("p", "group-label", "Between records tagged " + joined + " · " + between.length));
+      if (!between.length) {
+        linkPanel.append(el("p", "empty", "No recorded connection joins records tagged " + joined + "."));
+      } else {
+        const box = el("div");
+        paged(box, between, connectionCard, "connections");
+        linkPanel.append(box);
+      }
+      const others = edges.filter(function (edge) { return between.indexOf(edge) === -1; });
+      if (others.length) {
+        linkPanel.append(el("p", "group-label", "Other recorded connections for either topic · " + others.length));
+        const box = el("div");
+        paged(box, others, connectionCard, "connections");
+        linkPanel.append(box);
+      }
+    } else if (!edges.length) {
       linkPanel.append(el("p", "empty", "No recorded connection matched this topic."));
     } else {
       const seen = new Set();
@@ -429,6 +554,15 @@
       }
     }
     host.append(linkPanel);
+
+    if (plus && studyBody.childNodes.length) {
+      const studyPanel = el("section", "panel");
+      studyPanel.id = "curated-studies";
+      studyPanel.append(el("h2", "", studies.length === 1 ? "Curated study" : "Curated studies"));
+      studies.forEach(function (study) { studyPanel.append(el("p", "group-label", study.title)); });
+      studyPanel.append(studyBody);
+      host.append(studyPanel);
+    }
 
     const recordPanel = el("section", "panel");
     recordPanel.id = "records";
